@@ -10,21 +10,22 @@ referenced from the root [`README.md`](../README.md).
 | `backup_demo.png` | Q2: `backup.sh` success message with archive name and size | Rendered from the real `ShellScripts/backup_demo.txt` run against `~/DeveloperPortfolio`. |
 | `api_demo.png` | Q3: `curl` + `jq` field extraction, post count and 200/404 checks | Rendered from the real `API/jq_output.txt` capture. |
 | `github_profile.png` | Q4: public GitHub profile page | Headless Chrome capture of <https://github.com/Pranavgupta1980>. |
-| `linkedin_profile.png` | Q4: LinkedIn profile layout and project evidence | **Preview** built from the public profile data because LinkedIn requires sign-in for automated browsers. Replace with a live capture. |
-| `portfolio_website.png` | Q4: GitHub Pages portfolio website rendering | Headless Chrome capture of the local `index.html`. |
+| `portfolio_website.png` | Q4: portfolio website rendering | Headless Chrome capture of the local `index.html`. |
 | `resume_preview.png` | Q4: one-page resume layout | Headless Chrome capture of `Portfolio/resume.html` (the PDF is generated from the same file). |
 
-## Important replacement step
+## Missing evidence you must add
 
-`linkedin_profile.png` is the only image that is not a literal live-page
-capture. LinkedIn serves an `authwall` to headless browsers. Before the viva:
+`linkedin_profile.png` is **not committed**. LinkedIn serves an authentication
+wall to automated browsers, and an invented profile image would be false
+evidence. Capture the real page yourself before the viva:
 
 1. Sign in to <https://www.linkedin.com/in/pranav-gupta-1a8356254>.
 2. Update the headline, About, Education and DeveloperPortfolio project using
    [`../Portfolio/linkedin_profile.md`](../Portfolio/linkedin_profile.md).
-3. Take a clean screenshot of the profile header + About + project section.
-4. Overwrite `Screenshots/linkedin_profile.png`.
-5. Commit with `docs: replace LinkedIn preview with live profile screenshot`.
+3. Take a clean screenshot of the profile header, About and project section.
+4. Save it as `Screenshots/linkedin_profile.png`.
+5. Add it to the repository, then reference it from the root `README.md` and
+   `Portfolio/README.md` (or leave those references as the pending note).
 
 Similarly, update `github_profile.png` after adding the display name, bio,
 profile README and pinned repository described in

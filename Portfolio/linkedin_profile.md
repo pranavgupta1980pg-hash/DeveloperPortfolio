@@ -1,14 +1,13 @@
 # LinkedIn Profile Evidence — Pranav Gupta
 
 **Profile:** <https://www.linkedin.com/in/pranav-gupta-1a8356254>  
-**Screenshot:** [`../Screenshots/linkedin_profile.png`](../Screenshots/linkedin_profile.png)
+**Screenshot:** **not committed yet** — capture it from a signed-in browser
+using the steps at the end of this file.
 
-> **Important:** LinkedIn shows a sign-in wall to automated browsers. The
-> committed image is a profile preview built from the public profile data
-> (name, university, course and project links) so the layout and wording can be
-> checked. Sign in on your own browser once, update the fields below, and
-> replace the image with a live capture before the viva. The `Screenshots/README.md`
-> file records this substitution step.
+> **Important:** LinkedIn shows a sign-in wall to automated browsers, so no
+> automated screenshot is possible. Rather than commit an invented profile
+> image, this repository leaves the screenshot slot empty until it can be
+> captured honestly. Apply the fields below, then follow the capture steps.
 
 ## Headline
 
@@ -71,7 +70,7 @@ GitHub: https://github.com/Pranavgupta1980
 
 ## Profile checklist
 
-- [x] Public profile URL and 137 connections (as observed publicly).
+- [x] Public profile URL present in the resume and site.
 - [x] University and course present in the public snippet.
 - [x] DeveloperPortfolio project prepared with GitHub link.
 - [ ] Professional photo.
@@ -81,7 +80,7 @@ GitHub: https://github.com/Pranavgupta1980
 - [ ] DeveloperPortfolio added under **Projects** with the GitHub URL.
 - [ ] Skills added (at least 10).
 - [ ] Custom URL kept as `linkedin.com/in/pranav-gupta-1a8356254`.
-- [ ] `Screenshots/linkedin_profile.png` re-captured from the live profile.
+- [ ] `Screenshots/linkedin_profile.png` captured from the signed-in profile and added to the repository.
 
 ## How to capture the live screenshot
 
@@ -95,6 +94,6 @@ GitHub: https://github.com/Pranavgupta1980
 
    ```bash
    git add Screenshots/linkedin_profile.png
-   git commit -m "docs: replace LinkedIn preview with live profile screenshot"
+   git commit -m "docs: add signed-in LinkedIn profile screenshot"
    git push
    ```

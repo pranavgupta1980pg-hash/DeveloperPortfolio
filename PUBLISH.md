@@ -3,8 +3,8 @@
 The repository is complete locally. Follow these steps once to publish it as a
 public GitHub repository and enable GitHub Pages.
 
-**Target:** <https://github.com/Pranavgupta1980/DeveloperPortfolio>  
-**Live site:** <https://pranavgupta1980.github.io/DeveloperPortfolio>
+**Repository target:** <https://github.com/Pranavgupta1980/DeveloperPortfolio>  
+**Site URL after publishing:** <https://pranavgupta1980.github.io/DeveloperPortfolio>
 
 ## 1. Sign in to GitHub CLI
 
@@ -33,8 +33,7 @@ From the repository root:
 cd "C:\Users\Subha Gupta\OneDrive\Documents\Default Project\DeveloperPortfolio"
 
 # The local history already exists on the main branch.
-git remote add origin https://github.com/Pranavgupta1980/DeveloperPortfolio.git
-
+# `gh repo create` adds `origin` and pushes for you.
 gh repo create Pranavgupta1980/DeveloperPortfolio `
   --public `
   --source . `
@@ -43,8 +42,9 @@ gh repo create Pranavgupta1980/DeveloperPortfolio `
   --description "Developer ecosystem portfolio: Linux, Bash, APIs, resume and GitHub Pages"
 ```
 
-`gh repo create` is idempotent enough for a first publish. If the repository
-already exists, use `git push -u origin main` instead.
+`gh repo create` is idempotent enough for a first publish. If `origin` already
+exists, skip the command above and run `git push -u origin main` instead. If the
+repository already exists, use `git push -u origin main` as well.
 
 Verify:
 
@@ -105,8 +105,9 @@ These settings need a signed-in browser and are not part of the repository:
    profile README, and pin `DeveloperPortfolio`.
 2. **LinkedIn:** apply the headline, About and project entry from
    [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md).
-3. Re-capture `Screenshots/github_profile.png` and
-   `Screenshots/linkedin_profile.png` from the updated pages.
+3. Re-capture `Screenshots/github_profile.png` and capture
+   `Screenshots/linkedin_profile.png` from the signed-in profiles. The LinkedIn
+   image is intentionally absent until a real capture is available.
 4. Commit the refreshed evidence:
 
    ```powershell
@@ -124,4 +125,4 @@ These settings need a signed-in browser and are not part of the repository:
 | `repository not found` on push | The repo was not created, or the account lacks access. Run `gh repo create` again. |
 | Pages shows 404 | Confirm branch `main`, folder `/ (root)`, and that `index.html` is at the repository root. |
 | Pages builds an old version | Push a new commit or re-run the workflow from the **Actions** tab. |
-| LinkedIn screenshot is a preview | Sign in, update the profile, then replace `Screenshots/linkedin_profile.png` as described in [`Screenshots/README.md`](Screenshots/README.md). |
+| LinkedIn screenshot is missing | Expected: LinkedIn blocks automated capture. Sign in, update the profile, capture the page and add `Screenshots/linkedin_profile.png` as described in [`Screenshots/README.md`](Screenshots/README.md). |

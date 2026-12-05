@@ -54,8 +54,17 @@ if ($dirty) {
 gh repo view $full *> $null
 if ($LASTEXITCODE -ne 0) {
   Write-Host "Creating public repository $full ..." -ForegroundColor Cyan
-  gh repo create $full --public --source . --remote origin --push `
-    --description 'Developer ecosystem portfolio: Linux, Bash, APIs, resume and GitHub Pages'
+  git remote get-url origin *> $null
+  if ($LASTEXITCODE -eq 0) {
+    # `origin` already exists, so let gh create the repo and then push explicitly.
+    gh repo create $full --public --source . --push `
+      --description 'Developer ecosystem portfolio: Linux, Bash, APIs, resume and GitHub Pages'
+    if ($LASTEXITCODE -ne 0) { Fail 'gh repo create failed.' }
+    git push -u origin main
+  } else {
+    gh repo create $full --public --source . --remote origin --push `
+      --description 'Developer ecosystem portfolio: Linux, Bash, APIs, resume and GitHub Pages'
+  }
   if ($LASTEXITCODE -ne 0) { Fail 'gh repo create failed.' }
 } else {
   Write-Host "Repository $full already exists; pushing main ..." -ForegroundColor Cyan

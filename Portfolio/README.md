@@ -60,15 +60,16 @@ The site is built from the root `index.html`:
 ## Screenshots
 
 See [`../Screenshots/README.md`](../Screenshots/README.md) for the full evidence
-table. The two profile screenshots are:
+table. The profile evidence is:
 
 - `Screenshots/github_profile.png` — captured from the public GitHub profile.
-- `Screenshots/linkedin_profile.png` — preview built from public profile data;
-  replace with a signed-in capture before the viva.
+- `Screenshots/linkedin_profile.png` — **not committed**; capture it from a
+  signed-in browser after applying [`linkedin_profile.md`](linkedin_profile.md).
+  No invented profile image is included.
 
 ## Commit history
 
-The portfolio was committed in 14 stages rather than as one batch:
+The portfolio was committed in logical stages rather than as one batch:
 
 ```text
 chore: initialise DeveloperPortfolio repository

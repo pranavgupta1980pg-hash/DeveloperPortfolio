@@ -6,7 +6,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Pranavgupta1980-181717?logo=github)](https://github.com/Pranavgupta1980)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pranav--gupta--1a8356254-0A66C2?logo=linkedin)](https://www.linkedin.com/in/pranav-gupta-1a8356254)
-[![Live site](https://img.shields.io/badge/GitHub%20Pages-Live-2ea44f?logo=githubpages)](https://pranavgupta1980.github.io/DeveloperPortfolio)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A beginner developer ecosystem portfolio that connects four kinds of evidence:
@@ -14,7 +13,13 @@ the machine I work on, the scripts I write, the APIs I can consume, and the
 professional profile I am building. Every claim below has a file, a command or
 a screenshot behind it.
 
-> **Live portfolio:** <https://pranavgupta1980.github.io/DeveloperPortfolio>
+> **Publication status:** the repository and its commit history are complete
+> locally, but it has **not been pushed to GitHub yet**. [`PUBLISH.md`](PUBLISH.md)
+> contains the one-time publish and GitHub Pages steps. URLs labelled
+> *(after publishing)* will exist only after those steps run.
+>
+> **Grader shortcut:** [`Assessment_Map.md`](Assessment_Map.md) maps every
+> requirement to the file that satisfies it.
 
 ## What is inside
 
@@ -23,7 +28,7 @@ a screenshot behind it.
 | [`Linux/`](Linux/) | **Q1 — CO1** | System profile, required command outputs, binary conversion and a reproducible collector. |
 | [`ShellScripts/`](ShellScripts/) | **Q2 — CO2** | Executable `sysinfo.sh` and `backup.sh`, real output files and screenshots. |
 | [`API/`](API/) | **Q3 — CO3** | GitHub Users + JSONPlaceholder JSON, `jq` extraction, Python client and a written API summary. |
-| [`Portfolio/`](Portfolio/) | **Q4 — CO4** | One-page resume PDF, semester-wise roadmap, GitHub/LinkedIn profile evidence and website source. |
+| [`Portfolio/`](Portfolio/) | **Q4 — CO4** | One-page resume PDF, semester-wise roadmap, GitHub profile guide and LinkedIn profile plan. |
 | [`Screenshots/`](Screenshots/) | All sections | Terminal, API, profile, website and resume evidence. |
 | [`index.html`](index.html) | Q4 — CO4 | Responsive GitHub Pages portfolio. |
 
@@ -78,7 +83,6 @@ DeveloperPortfolio/
 │   ├── backup_demo.png
 │   ├── api_demo.png
 │   ├── github_profile.png
-│   ├── linkedin_profile.png
 │   ├── portfolio_website.png
 │   ├── resume_preview.png
 │   └── README.md
@@ -86,6 +90,7 @@ DeveloperPortfolio/
 │   └── publish.ps1
 ├── .gitignore
 ├── .gitattributes
+├── Assessment_Map.md
 ├── LICENSE
 ├── PUBLISH.md
 ├── index.html
@@ -125,9 +130,11 @@ circuits.
 
 ## Q2 — Shell scripting and automation (CO2)
 
-Both scripts are executable, include an author comment and validate their
-inputs. They run without errors on Git Bash and use the primary Linux commands
-when available.
+The two required scripts are executable, include an author comment and validate
+their inputs. They run without errors on Git Bash and use the primary Linux
+commands when available. Five additional automation scripts (system inventory,
+home backup with rotation, log analysis, log cleanup and health checks) and a
+42-check test suite demonstrate the same practices at a larger scale.
 
 ### `sysinfo.sh`
 
@@ -164,13 +171,34 @@ Usage: ./backup.sh <folder>
 
 ![Q2 — backup.sh success message](Screenshots/backup_demo.png)
 
+### Extended automation toolkit
+
+| Script | Purpose |
+|---|---|
+| `system_info.sh` | System report with JSON output. |
+| `backup_home.sh` | Home backup with rotation and SHA-256 checksums. |
+| `log_analyzer.sh` | Access-log summary: status codes, top paths, slowest requests. |
+| `log_cleanup.sh` | Age-based cleanup with a safe dry-run mode. |
+| `health_check.sh` | Disk, memory and HTTP checks with warning/critical exit codes. |
+| `run_all.sh` | Runs the toolkit against `sample_data/` into `sample_output/`. |
+
+```bash
+./ShellScripts/run_all.sh --skip-network
+./ShellScripts/tests/test_scripts.sh   # RESULT: 42 passed, 0 failed
+```
+
+Full behaviour and captured output are documented in
+[`ShellScripts/README.md`](ShellScripts/README.md).
+
 ## Q3 — GitHub repository and API interaction (CO3)
 
 ### Repository quality
 
-- Public repository named exactly **DeveloperPortfolio**.
+- Repository named exactly **DeveloperPortfolio**, ready to publish (see
+  [`PUBLISH.md`](PUBLISH.md)).
 - `.gitignore` covers `__pycache__/`, `*.pyc`, `.env` and `.DS_Store`.
-- **14 Conventional Commits** (one per stage, not one giant commit).
+- A staged **Conventional Commit** history, with one commit per deliverable
+  rather than one giant commit.
 - Root README introduces the portfolio, lists all four sections and links to
   GitHub and LinkedIn.
 - All five required folders are present.
@@ -254,18 +282,15 @@ certification. The editable source is [`Portfolio/resume.html`](Portfolio/resume
 ### LinkedIn profile
 
 **Profile:** <https://www.linkedin.com/in/pranav-gupta-1a8356254>  
-**Screenshot:** [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png)  
 **Headline, About and project entry:** [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md)
 
-![LinkedIn profile](Screenshots/linkedin_profile.png)
+A signed-in LinkedIn screenshot is **not committed**. LinkedIn serves an
+authentication wall to automated browsers, and inventing a profile image would
+be misleading evidence. Apply the text in the guide, capture your own profile,
+and add it as `Screenshots/linkedin_profile.png`; the exact steps are in
+[`Screenshots/README.md`](Screenshots/README.md).
 
-> **Honest note:** LinkedIn serves a sign-in wall to automated browsers. The
-> committed image is a profile preview built from the public profile data; the
-> exact fields and a one-minute replacement procedure are documented in
-> `Portfolio/linkedin_profile.md`. The GitHub image is a live public capture;
-> update it after adding the bio, profile README and pinned repository.
-
-### GitHub Pages website
+### Portfolio website (GitHub Pages-ready)
 
 The root [`index.html`](index.html) contains:
 
@@ -273,9 +298,9 @@ The root [`index.html`](index.html) contains:
 - an About Me paragraph;
 - a skills section with badges;
 - project cards for **DeveloperPortfolio** and SwiftCart, each with a GitHub link;
-- a contact section with GitHub, LinkedIn, repository and live-site URLs.
+- a contact section with GitHub, LinkedIn and repository links.
 
-**Live URL:** <https://pranavgupta1980.github.io/DeveloperPortfolio>
+**Deployment URL (after publishing):** <https://pranavgupta1980.github.io/DeveloperPortfolio>
 
 ![Portfolio website](Screenshots/portfolio_website.png)
 
@@ -318,7 +343,7 @@ Manual commands, verification steps and troubleshooting are in
 [`PUBLISH.md`](PUBLISH.md). The target URLs are:
 
 - Repository — <https://github.com/Pranavgupta1980/DeveloperPortfolio>
-- Live site — <https://pranavgupta1980.github.io/DeveloperPortfolio>
+- Site (after publishing) — <https://pranavgupta1980.github.io/DeveloperPortfolio>
 
 ## Commit history
 
@@ -347,8 +372,8 @@ docs: finalise README and publishing guide
 |---|---|
 | GitHub | <https://github.com/Pranavgupta1980> |
 | LinkedIn | <https://www.linkedin.com/in/pranav-gupta-1a8356254> |
-| Live portfolio | <https://pranavgupta1980.github.io/DeveloperPortfolio> |
-| Repository | <https://github.com/Pranavgupta1980/DeveloperPortfolio> |
+| Portfolio site (after publishing) | <https://pranavgupta1980.github.io/DeveloperPortfolio> |
+| Repository (after publishing) | <https://github.com/Pranavgupta1980/DeveloperPortfolio> |
 
 ## Academic integrity
 

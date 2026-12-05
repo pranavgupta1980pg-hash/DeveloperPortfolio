@@ -1,8 +1,9 @@
 # Q2 — Shell Scripting &amp; Automation (CO2)
 
-Two executable Bash scripts that automate real developer tasks. Both include a
-shebang (`#!/usr/bin/env bash`), an author comment, argument validation and a
-non-zero exit status on failure.
+The two required executable Bash scripts automate real developer tasks, and a
+five-script extended toolkit adds log analysis, cleanup, backups and health
+checks. Every script includes a shebang (`#!/usr/bin/env bash`), an author
+comment, argument validation and a non-zero exit status on failure.
 
 ## Script 2A — `sysinfo.sh`
 
@@ -95,7 +96,7 @@ RESULT: 42 passed, 0 failed
 | `run_all.sh` | Runs the extended toolkit against `sample_data/` into `sample_output/`. |
 | `tests/test_scripts.sh` | 42 offline self-tests for all of the above. |
 
-The four extended scripts are **additional** practice, not part of the required
+The five extended scripts are **additional** practice, not part of the required
 Q2 brief. Run them all with:
 
 ```bash
