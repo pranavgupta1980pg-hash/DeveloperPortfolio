@@ -3,12 +3,12 @@
  Student : Pranav Gupta (260160024), BCA (AI & DS), Section C
  Host    : LAPTOP-O1C0716G
  Shell   : /usr/bin/bash (GNU bash, version 5.3.15(2)-release (x86_64-pc-cygwin))
- Date    : 2026-12-05 11:05:14 IST
+ Date    : 2026-12-05 12:14:07 IST
 ======================================================================
 
 $ ls -la ~
 total 46067
-drwxr-xr-x 1 Subha Gupta 197609        0 Dec  5 11:00 .
+drwxr-xr-x 1 Subha Gupta 197609        0 Dec  5 11:05 .
 drwxr-xr-x 1 Subha Gupta 197609        0 Jan  8  2025 ..
 drwxr-xr-x 1 Subha Gupta 197609        0 May 23  2025 .VPNMaster
 drwxr-xr-x 1 Subha Gupta 197609        0 Jun  1  2025 .android
@@ -32,6 +32,8 @@ lrwxrwxrwx 1 Subha Gupta 197609       36 Jan  9  2025 Application Data -> /c/Use
 drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Contacts
 lrwxrwxrwx 1 Subha Gupta 197609       64 Jan  9  2025 Cookies -> /c/Users/Subha Gupta/AppData/Local/Microsoft/Windows/INetCookies
 drwxr-xr-x 1 Subha Gupta 197609        0 Aug  1  2025 CrossDevice
+lrwxrwxrwx 1 Subha Gupta 197609       74 Dec  5 11:05 DeveloperPortfolio -> /c/Users/Subha Gupta/OneDrive/Documents/Default Project/DeveloperPortfolio
+drwxr-xr-x 1 Subha Gupta 197609        0 Dec  5 11:19 DeveloperPortfolio_Backups
 drwxr-xr-x 1 Subha Gupta 197609        0 Jan  8  2025 Documents
 drwxr-xr-x 1 Subha Gupta 197609        0 Dec  1 11:26 Downloads
 drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Favorites
@@ -46,7 +48,7 @@ lrwxrwxrwx 1 Subha Gupta 197609       30 Jan  9  2025 My Documents -> /c/Users/S
 -rw-r--r-- 1 Subha Gupta 197609   561152 Sep 19 13:56 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000002.regtrans-ms
 -rw-r--r-- 1 Subha Gupta 197609     4096 Dec  3 10:04 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000002.regtrans-ms.cnpf
 lrwxrwxrwx 1 Subha Gupta 197609       72 Jan  9  2025 NetHood -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Network Shortcuts
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 27 20:15 OneDrive
+drwxr-xr-x 1 Subha Gupta 197609        0 Dec  5 11:58 OneDrive
 lrwxrwxrwx 1 Subha Gupta 197609       72 Jan  9  2025 PrintHood -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
 lrwxrwxrwx 1 Subha Gupta 197609       61 Jan  9  2025 Recent -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Recent
 drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Saved Games
@@ -69,23 +71,22 @@ drwxr-xr-x 1 Subha Gupta 197609        0 Nov 25 21:55 iCloudPhotos
 
 $ ps aux | head -10
       PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
-     1385       1    1385      23340  ?         197609 11:04:55 /usr/bin/bash
-     1776       1    1776      15748  ?         197609 11:05:13 /usr/bin/bash
-     1862    1776    1776      30520  ?         197609 11:05:14 /usr/bin/bash
-     1745    1385    1385      19424  ?         197609 11:05:12 /usr/bin/bash
-     1861    1776    1776      28364  ?         197609 11:05:14 /usr/bin/ps
+     2770    2760    2034      22376  ?         197609 12:14:07 /usr/bin/ps
+     2034       1    2034      11320  ?         197609 12:13:22 /usr/bin/bash
+     2771    2760    2034      16360  ?         197609 12:14:07 /usr/bin/bash
+     2760    2034    2034      27552  ?         197609 12:14:06 /usr/bin/bash
 
 $ df -h
 Filesystem            Size  Used Avail Use% Mounted on
-C:/Program Files/Git  219G  150G   69G  69% /
+C:/Program Files/Git  219G  155G   64G  72% /
 D:                    257G 1006M  257G   1% /d
 
 $ free -h
 free: command not found in this environment; values read from /proc/meminfo
                total        used        free      shared  buff/cache   available
-Mem:            15.6Gi       10.5Gi        5.1Gi        0.0Gi        0.0Gi        5.1Gi
-Swap:            2.9Gi        0.9Gi        2.0Gi
+Mem:            15.6Gi       11.7Gi        4.0Gi        0.0Gi        0.0Gi        4.0Gi
+Swap:            2.9Gi        1.2Gi        1.7Gi
 
 ======================================================================
- End of captured output — 2026-12-05 11:05:14
+ End of captured output — 2026-12-05 12:14:07
 ======================================================================
