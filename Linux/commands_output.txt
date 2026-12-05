@@ -1,0 +1,91 @@
+======================================================================
+ DeveloperPortfolio — Q1 Linux Command Outputs
+ Student : Pranav Gupta (260160024), BCA (AI & DS), Section C
+ Host    : LAPTOP-O1C0716G
+ Shell   : /usr/bin/bash (GNU bash, version 5.3.15(2)-release (x86_64-pc-cygwin))
+ Date    : 2026-12-05 11:05:14 IST
+======================================================================
+
+$ ls -la ~
+total 46067
+drwxr-xr-x 1 Subha Gupta 197609        0 Dec  5 11:00 .
+drwxr-xr-x 1 Subha Gupta 197609        0 Jan  8  2025 ..
+drwxr-xr-x 1 Subha Gupta 197609        0 May 23  2025 .VPNMaster
+drwxr-xr-x 1 Subha Gupta 197609        0 Jun  1  2025 .android
+drwxr-xr-x 1 Subha Gupta 197609        0 Oct 22 14:31 .antigravity-ide
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 24 19:28 .cache
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 24 19:28 .config
+drwxr-xr-x 1 Subha Gupta 197609        0 Dec  1 18:17 .copilot
+drwxr-xr-x 1 Subha Gupta 197609        0 Oct 22 14:31 .gemini
+-rw-r--r-- 1 Subha Gupta 197609      251 Dec  5 11:00 .gitconfig
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 24 19:28 .local
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 29 14:16 .matplotlib
+-rw-r--r-- 1 Subha Gupta 197609        7 Dec  5 10:54 .node_repl_history
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 15 14:20 .opencode
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 17 09:08 .opera
+drwxr-xr-x 1 Subha Gupta 197609        0 Oct  8 13:29 .vscode
+drwxr-xr-x 1 Subha Gupta 197609        0 May  7  2026 .vscode-insiders
+drwxr-xr-x 1 Subha Gupta 197609        0 May  7  2026 .vscode-insiders-shared
+drwxr-xr-x 1 Subha Gupta 197609        0 May  7  2026 .vscode-shared
+drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 AppData
+lrwxrwxrwx 1 Subha Gupta 197609       36 Jan  9  2025 Application Data -> /c/Users/Subha Gupta/AppData/Roaming
+drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Contacts
+lrwxrwxrwx 1 Subha Gupta 197609       64 Jan  9  2025 Cookies -> /c/Users/Subha Gupta/AppData/Local/Microsoft/Windows/INetCookies
+drwxr-xr-x 1 Subha Gupta 197609        0 Aug  1  2025 CrossDevice
+drwxr-xr-x 1 Subha Gupta 197609        0 Jan  8  2025 Documents
+drwxr-xr-x 1 Subha Gupta 197609        0 Dec  1 11:26 Downloads
+drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Favorites
+drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Links
+lrwxrwxrwx 1 Subha Gupta 197609       34 Jan  9  2025 Local Settings -> /c/Users/Subha Gupta/AppData/Local
+lrwxrwxrwx 1 Subha Gupta 197609       30 Jan  9  2025 My Documents -> /c/Users/Subha Gupta/Documents
+-rw-r--r-- 1 Subha Gupta 197609 30670848 Dec  3 10:04 NTUSER.DAT
+-rw-r--r-- 1 Subha Gupta 197609    73728 Nov  5 14:08 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TM.blf
+-rw-r--r-- 1 Subha Gupta 197609     4096 Dec  3 10:04 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TM.blf.cnpf
+-rw-r--r-- 1 Subha Gupta 197609   561152 Nov  5 14:08 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Subha Gupta 197609     4096 Dec  3 10:04 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 Subha Gupta 197609   561152 Sep 19 13:56 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 Subha Gupta 197609     4096 Dec  3 10:04 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 Subha Gupta 197609       72 Jan  9  2025 NetHood -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Network Shortcuts
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 27 20:15 OneDrive
+lrwxrwxrwx 1 Subha Gupta 197609       72 Jan  9  2025 PrintHood -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
+lrwxrwxrwx 1 Subha Gupta 197609       61 Jan  9  2025 Recent -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Recent
+drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Saved Games
+drwxr-xr-x 1 Subha Gupta 197609        0 Jan  8  2025 Searches
+lrwxrwxrwx 1 Subha Gupta 197609       61 Jan  9  2025 SendTo -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/SendTo
+lrwxrwxrwx 1 Subha Gupta 197609       65 Jan  9  2025 Start Menu -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Start Menu
+lrwxrwxrwx 1 Subha Gupta 197609       64 Jan  9  2025 Templates -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Templates
+drwxr-xr-x 1 Subha Gupta 197609        0 Jul  3 23:18 Videos
+drwxr-xr-x 1 Subha Gupta 197609        0 Jul 26 13:39 WPS Cloud
+drwxr-xr-x 1 Subha Gupta 197609        0 Jul 26 11:35 WPS Cloud Files
+drwxr-xr-x 1 Subha Gupta 197609        0 Mar 20  2026 WPSDrive
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 18 10:17 data handling python
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 25 21:55 iCloudDrive
+drwxr-xr-x 1 Subha Gupta 197609        0 Nov 25 21:55 iCloudPhotos
+-rw-r--r-- 1 Subha Gupta 197609  7662592 Jan  9  2025 ntuser.dat.LOG1
+-rw-r--r-- 1 Subha Gupta 197609  7504896 Jan  9  2025 ntuser.dat.LOG2
+-rw-r--r-- 1 Subha Gupta 197609       20 Jan  9  2025 ntuser.ini
+-rw-r--r-- 1 Subha Gupta 197609      976 Oct 22 14:00 prn.html
+-rw-r--r-- 1 Subha Gupta 197609        0 Apr 11  2026 weather
+
+$ ps aux | head -10
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1385       1    1385      23340  ?         197609 11:04:55 /usr/bin/bash
+     1776       1    1776      15748  ?         197609 11:05:13 /usr/bin/bash
+     1862    1776    1776      30520  ?         197609 11:05:14 /usr/bin/bash
+     1745    1385    1385      19424  ?         197609 11:05:12 /usr/bin/bash
+     1861    1776    1776      28364  ?         197609 11:05:14 /usr/bin/ps
+
+$ df -h
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  219G  150G   69G  69% /
+D:                    257G 1006M  257G   1% /d
+
+$ free -h
+free: command not found in this environment; values read from /proc/meminfo
+               total        used        free      shared  buff/cache   available
+Mem:            15.6Gi       10.5Gi        5.1Gi        0.0Gi        0.0Gi        5.1Gi
+Swap:            2.9Gi        0.9Gi        2.0Gi
+
+======================================================================
+ End of captured output — 2026-12-05 11:05:14
+======================================================================
