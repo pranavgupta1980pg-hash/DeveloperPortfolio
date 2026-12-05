@@ -1,13 +1,5 @@
+# Keep shell scripts and documentation Unix-friendly across Windows and WSL.
 * text=auto
-
-*.sh   text eol=lf
-*.py   text eol=lf
-*.md   text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
 *.json text eol=lf
-*.yml  text eol=lf
-*.yaml text eol=lf
-
-*.pdf  binary
-*.png  binary
-*.jpg  binary
-*.tar.gz binary
