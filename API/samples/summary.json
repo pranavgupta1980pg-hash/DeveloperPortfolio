@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-05T05:38:44Z",
+  "username": "Pranavgupta1980",
+  "profile": {
+    "name": null,
+    "bio": null,
+    "company": null,
+    "location": null,
+    "blog": "",
+    "public_repos": 2,
+    "public_gists": 0,
+    "followers": 0,
+    "following": 0,
+    "created_at": "2026-05-07T08:47:48Z",
+    "account_age_days": 211,
+    "html_url": "https://github.com/Pranavgupta1980",
+    "avatar_url": "https://avatars.githubusercontent.com/u/282520737?v=4"
+  },
+  "repositories": {
+    "count": 2,
+    "total_stars": 0,
+    "total_forks": 0,
+    "languages": {
+      "HTML": 1
+    },
+    "most_recent_update": "2026-11-29T10:15:34Z",
+    "top_by_stars": [
+      {
+        "name": "swiftcart-delivery-analytics",
+        "description": "Synthetic retail delivery-delay analytics: REST acquisition, cleaning, validation, EDA, dashboard, feature pipelines, MLflow experiments and capstone report",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "updated_at": "2026-11-29T10:15:34Z",
+        "html_url": "https://github.com/Pranavgupta1980/swiftcart-delivery-analytics",
+        "topics": []
+      },
+      {
+        "name": "pranav-",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "updated_at": "2026-05-07T08:48:32Z",
+        "html_url": "https://github.com/Pranavgupta1980/pranav-",
+        "topics": []
+      }
+    ],
+    "all": [
+      {
+        "name": "swiftcart-delivery-analytics",
+        "description": "Synthetic retail delivery-delay analytics: REST acquisition, cleaning, validation, EDA, dashboard, feature pipelines, MLflow experiments and capstone report",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "updated_at": "2026-11-29T10:15:34Z",
+        "html_url": "https://github.com/Pranavgupta1980/swiftcart-delivery-analytics",
+        "topics": []
+      },
+      {
+        "name": "pranav-",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "updated_at": "2026-05-07T08:48:32Z",
+        "html_url": "https://github.com/Pranavgupta1980/pranav-",
+        "topics": []
+      }
+    ]
+  }
+}
