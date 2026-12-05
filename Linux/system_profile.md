@@ -2,56 +2,40 @@
 
 **Workstation:** HP Victus 15 (15-fa1xxx)  
 **Hostname:** `LAPTOP-O1C0716G`  
-**Captured:** 5 December 2026  
-**Repository:** [DeveloperPortfolio](https://github.com/Pranavgupta1980/DeveloperPortfolio)
+**Linux environment:** Ubuntu 26.04.1 LTS on WSL 2  
+**Captured:** 5 December 2026
 
 ## Hardware and Operating System
 
 | Component | Specification |
 |---|---|
-| CPU model | 12th Gen Intel® Core™ i5-12450H (2.00 GHz base, 12 MB cache) |
-| CPU cores | 8 physical cores / 12 logical processors |
-| Total RAM | 16 GB (16,802,910,208 bytes ≈ 15.65 GiB) |
-| Available RAM | ≈ 5.1 GiB available at the time of capture (/proc/meminfo) |
+| CPU model | 12th Gen Intel(R) Core(TM) i5-12450H |
+| CPU cores | 8 physical cores / 12 logical processors on the host; WSL 2 exposes 12 logical CPUs (6 cores per socket, 2 threads per core) |
+| Total RAM | 16 GB on the host (16,802,910,208 bytes); 7.6 GiB visible inside WSL 2 |
+| Available RAM | Approximately 7.1 GiB available inside WSL at the time of capture |
 | Primary storage | 512 GB Samsung MZVL2512HCJQ-00BH1 NVMe SSD |
-| Storage layout | C: 218.16 GiB (Windows) · D: 257.00 GiB (data) |
-| Operating system | Microsoft Windows 11 Home Single Language, 64-bit |
-| OS version | 10.0.26300 (Windows 11, build 26300) |
-| Kernel | Windows NT 10.0.26300 |
-| Shell | GNU Bash 5.3.15 (Git Bash / MSYS2) |
-| Toolchain | Git 2.56.0 · Python 3.12.10 · Node.js 26.13.1 · GNU Awk 5.4.1 |
+| Storage as seen by Linux | `/dev/sdd` is a 1 TB virtual disk; `lsblk` reports it as virtual, while the physical host disk is an SSD |
+| Operating system | Ubuntu 26.04.1 LTS (Resolute Raccoon), 64-bit, running on Windows 11 Home Single Language |
+| Kernel | Linux 6.18.58.1-microsoft-standard-WSL2 (x86_64) |
+| Shell | GNU Bash 5.3.9 |
+| Toolchain | Git, Python 3, curl, jq |
 
-> **Environment note.** The laptop does not dual-boot Linux and has no WSL
-> distribution installed, so `lscpu`, `free -h` and `lsblk` are not available in
-> Git Bash. The values above were collected with the native Windows
-> CIM/PowerShell equivalents and cross-checked in Git Bash with `uname -a`,
-> `nproc`, `/proc/cpuinfo`, `/proc/meminfo` and `df -h`. On a native Linux host
-> the script [`collect_system_info.sh`](collect_system_info.sh) runs the exact
-> commands `lscpu`, `free -h`, `lsblk` and `uname -a` and regenerates this
-> evidence.
->
-> **Account note.** This is a shared family laptop, so the local Windows profile
-> folder is named `Subha Gupta`. That name appears only inside the raw
-> `ls -la ~` output in [`commands_output.txt`](commands_output.txt); the student
-> and author of this repository is **Pranav Gupta**.
+> **Environment note.** The four required commands were run inside the Ubuntu
+> 26.04.1 LTS WSL 2 distribution. `lscpu` and `uname -a` describe the Linux
+> environment, while the physical RAM and NVMe SSD values were cross-checked
+> against the Windows host. WSL presents its own 8 GB memory budget and a
+> virtual block device, so those values are labelled separately rather than
+> presented as the physical hardware.
 
 ### Commands used
 
 ```bash
-# Linux / Git Bash
+lscpu
+free -h
+lsblk -d -o NAME,SIZE,ROTA,MODEL
 uname -a
-nproc
-grep -m1 'model name' /proc/cpuinfo
-grep -E '^(MemTotal|MemFree|MemAvailable):' /proc/meminfo
+cat /etc/os-release
 df -h
-```
-
-```powershell
-# Windows equivalents used for the hardware table
-Get-CimInstance Win32_Processor | Select-Object Name,NumberOfCores,NumberOfLogicalProcessors
-Get-CimInstance Win32_ComputerSystem | Select-Object TotalPhysicalMemory
-Get-CimInstance Win32_OperatingSystem | Select-Object Caption,Version,BuildNumber,FreePhysicalMemory
-Get-PhysicalDisk | Select-Object FriendlyName,MediaType,Size,BusType
 ```
 
 ## Binary Number Representation
@@ -89,10 +73,10 @@ Verification: 64 + 8 + 2 + 1 = **75**.
 
 ### 3. Why computers use binary internally
 
-Computers use binary because digital circuits have two stable, easy-to-detect
-voltage states — high and low, represented as 1 and 0 — which makes storage,
-logic and error-resistant hardware dramatically simpler and more reliable than
-circuits that would need to distinguish many different voltage levels.
+Computers use binary because digital circuits have two reliable voltage states,
+high and low, represented by 1 and 0, which makes storage and logic simpler and
+more resistant to noise than circuits that would need to distinguish many
+different voltage levels.
 
 ---
 

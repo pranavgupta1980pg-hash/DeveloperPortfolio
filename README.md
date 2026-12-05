@@ -121,12 +121,13 @@ circuits.
 
 ![Q1 — Linux command outputs](Screenshots/linux_commands.png)
 
-> **Environment note.** The laptop has no WSL distribution, so `lscpu`, `free`
-> and `lsblk` are not available in Git Bash. The specification table states this
-> and uses native CIM/PowerShell equivalents for those three values; everything
-> else was captured in a real Bash shell. `Linux/collect_system_info.sh` runs the
-> canonical Linux commands unchanged on Ubuntu. The 15-minute Linux re-capture
-> procedure is in [`Linux/ubuntu_capture_guide.md`](Linux/ubuntu_capture_guide.md).
+> **Environment note.** The Q1 transcript was captured in Git Bash (MSYS2) on
+> Windows 11, where `lscpu`, `free` and `lsblk` are not available. The
+> specification table states this and uses native CIM/PowerShell equivalents for
+> those three values; everything else was captured in a real Bash shell.
+> `Linux/collect_system_info.sh` runs the canonical Linux commands unchanged on
+> Ubuntu. The 15-minute Linux re-capture procedure is in
+> [`Linux/ubuntu_capture_guide.md`](Linux/ubuntu_capture_guide.md).
 
 ## Q2 — Shell scripting and automation (CO2)
 
