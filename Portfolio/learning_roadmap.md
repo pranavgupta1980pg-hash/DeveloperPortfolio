@@ -13,7 +13,7 @@ An honest audit, based on evidence in this repository rather than on how confide
 | Skill | Evidence I can show | Level (1-5) |
 |---|---|---|
 | Linux command line | `Linux/` system profile, 30+ command reference, real captured output | 3 |
-| Bash scripting | 5 production scripts, 42 passing tests, cron design | 3 |
+| Bash scripting | 5 production scripts, 41 passing tests, cron design | 3 |
 | Git & GitHub | This repository, staged commits, branch/merge workflow | 3 |
 | Python fundamentals | `API/github_api.py`, SwiftCart pipeline, 13 unit tests | 3 |
 | REST APIs & JSON | GitHub client with pagination, retries, rate limits | 3 |
@@ -272,7 +272,7 @@ Suggested cards for the first month:
 | Item | Evidence | Date |
 |---|---|---|
 | Linux system documentation | `Linux/system_profile.md` | Dec 2026 |
-| Bash automation toolkit | `ShellScripts/` with 42 tests | Dec 2026 |
+| Bash automation toolkit | `ShellScripts/` with 41 tests | Dec 2026 |
 | REST API client | `API/github_api.py` with 13 tests | Dec 2026 |
 | Resume and profiles | `Portfolio/` | Dec 2026 |
 | End-to-end analytics capstone | `swiftcart-delivery-analytics` repository | Nov 2026 |

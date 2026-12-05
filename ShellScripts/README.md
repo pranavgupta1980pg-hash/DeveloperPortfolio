@@ -68,15 +68,15 @@ $ ./ShellScripts/sysinfo.sh
 
 $ ./ShellScripts/backup.sh ~/DeveloperPortfolio
 Backup completed successfully.
-Archive : backup_2026-12-05_11-19-50.tar.gz
+Archive : backup_2026-12-05_06-55-36.tar.gz
 Location: ~/DeveloperPortfolio_Backups
-Size    : 1.2M
+Size    : 2.4M
 
 $ ./ShellScripts/backup.sh
 Usage: ./backup.sh <folder>
 
 $ ./ShellScripts/tests/test_scripts.sh
-RESULT: 42 passed, 0 failed
+RESULT: 41 passed, 0 failed
 ```
 
 ## Files
@@ -94,7 +94,7 @@ RESULT: 42 passed, 0 failed
 | `log_cleanup.sh` | Age-based log cleanup with a safe dry-run mode. |
 | `health_check.sh` | Disk, memory and HTTP checks with warning/critical exit codes. |
 | `run_all.sh` | Runs the extended toolkit against `sample_data/` into `sample_output/`. |
-| `tests/test_scripts.sh` | 42 offline self-tests for all of the above. |
+| `tests/test_scripts.sh` | 41 offline self-tests for all of the above. |
 
 The five extended scripts are **additional** practice, not part of the required
 Q2 brief. Run them all with:
@@ -104,6 +104,7 @@ Q2 brief. Run them all with:
 ./ShellScripts/tests/test_scripts.sh
 ```
 
-> **Windows note.** Git Bash does not ship `free`, `lscpu` or a full `ps aux`.
-> The scripts detect this and use clearly labelled fallbacks, so they still run
-> without errors. On Ubuntu the primary Linux branches execute.
+> **Environment note.** The primary runs and screenshots were captured in
+> Ubuntu 26.04.1 LTS on WSL 2, where `free`, `lscpu` and `ps aux` are available.
+> The scripts also detect Git Bash on Windows, where those commands are missing,
+> and use clearly labelled fallbacks so they still run without errors.

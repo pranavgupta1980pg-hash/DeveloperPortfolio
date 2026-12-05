@@ -121,21 +121,21 @@ circuits.
 
 ![Q1 — Linux command outputs](Screenshots/linux_commands.png)
 
-> **Environment note.** The Q1 transcript was captured in Git Bash (MSYS2) on
-> Windows 11, where `lscpu`, `free` and `lsblk` are not available. The
-> specification table states this and uses native CIM/PowerShell equivalents for
-> those three values; everything else was captured in a real Bash shell.
-> `Linux/collect_system_info.sh` runs the canonical Linux commands unchanged on
-> Ubuntu. The 15-minute Linux re-capture procedure is in
-> [`Linux/ubuntu_capture_guide.md`](Linux/ubuntu_capture_guide.md).
+> **Environment note.** The Q1 transcript was captured inside **Ubuntu 26.04.1
+> LTS on WSL 2**, so `lscpu`, `free -h`, `lsblk` and `uname -a` are native Linux
+> commands. WSL exposes its own 7.6 GiB memory budget and a virtual block device;
+> the physical 16 GB RAM and 512 GB Samsung NVMe SSD were cross-checked against
+> the Windows host. The full evidence and re-capture commands are in
+> [`Linux/system_profile.md`](Linux/system_profile.md) and
+> [`Linux/commands_output.txt`](Linux/commands_output.txt).
 
 ## Q2 — Shell scripting and automation (CO2)
 
 The two required scripts are executable, include an author comment and validate
-their inputs. They run without errors on Git Bash and use the primary Linux
-commands when available. Five additional automation scripts (system inventory,
-home backup with rotation, log analysis, log cleanup and health checks) and a
-42-check test suite demonstrate the same practices at a larger scale.
+their inputs. They were tested without errors inside Ubuntu 26.04.1 LTS on WSL 2.
+Five additional automation scripts (system inventory, home backup with rotation,
+log analysis, log cleanup and health checks) and a 41-check test suite
+demonstrate the same practices at a larger scale.
 
 ### `sysinfo.sh`
 
@@ -185,7 +185,7 @@ Usage: ./backup.sh <folder>
 
 ```bash
 ./ShellScripts/run_all.sh --skip-network
-./ShellScripts/tests/test_scripts.sh   # RESULT: 42 passed, 0 failed
+./ShellScripts/tests/test_scripts.sh   # RESULT: 41 passed, 0 failed
 ```
 
 Full behaviour and captured output are documented in

@@ -5,12 +5,12 @@ referenced from the root [`README.md`](../README.md).
 
 | File | What it proves | How it was captured |
 |---|---|---|
-| `linux_commands.png` | Q1: `ls -la ~`, `ps aux \| head -10`, `df -h` and `free -h` evidence | Rendered from the real `Linux/commands_output.txt` capture in Git Bash. |
+| `linux_commands.png` | Q1: `ls -la ~`, `ps aux \| head -10`, `df -h` and `free -h` evidence | Rendered from the real `Linux/commands_output.txt` capture in Ubuntu 26.04.1 LTS on WSL 2. |
 | `sysinfo_demo.png` | Q2: `sysinfo.sh` header, CPU, memory, top 3 processes and success footer | Rendered from the real `ShellScripts/sysinfo_output.txt` run. |
 | `backup_demo.png` | Q2: `backup.sh` success message with archive name and size | Rendered from the real `ShellScripts/backup_demo.txt` run against `~/DeveloperPortfolio`. |
 | `api_demo.png` | Q3: `curl` + `jq` field extraction, post count and 200/404 checks | Rendered from the real `API/jq_output.txt` capture. |
 | `github_profile.png` | Q4: public GitHub profile page | Headless Chrome capture of <https://github.com/Pranavgupta1980>. |
-| `portfolio_website.png` | Q4: portfolio website rendering | Headless Chrome capture of the local `index.html`. |
+| `portfolio_website.png` | Q4: portfolio website rendering | Headless Chrome capture of the deployed GitHub Pages site. |
 | `resume_preview.png` | Q4: one-page resume layout | Headless Chrome capture of `Portfolio/resume.html` (the PDF is generated from the same file). |
 
 ## Missing evidence you must add

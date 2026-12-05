@@ -5,30 +5,25 @@
  Roll No.   : 260160024 (Section C)
  Course     : BCA (AI & DS)
  University : K.R. Mangalam University
- Generated  : Saturday, 05 December 2026, 11:05:13 AM IST
+ Generated  : Saturday, 05 December 2026, 06:55:36 AM UTC
 ======================================================================
 
 CPU
   Model      : 12th Gen Intel(R) Core(TM) i5-12450H
+  Cores      : 6 physical (2 thread(s) per core)
   Logical CPUs: 12
 
 MEMORY
-  Source     : /proc/meminfo (available estimated from free + cache)
-  Total      : 15.6 GiB
-  Used       : 10.5 GiB (67.3%)
-  Free       : 5.1 GiB
-  Available  : 5.1 GiB
+  Total      : 7.6Gi
+  Used       : 456Mi (5.9%)
+  Free       : 6.9Gi
+  Available  : 7.1Gi
 
 TOP 3 PROCESSES BY CPU USAGE
-  Source: Windows process table (ps aux has no CPU column in Git Bash)
-
-Name             Id        CPU MemoryMB
-----             --        --- --------
-QHSafeTray    10468 233.984375     69.2
-explorer      10672    97.1875    671.6
-BingWallpaper  4804  94.140625    125.4
-
-
+pranav        46  5.8  0.0   4948  3676 pts/0    S+   06:55   0:00 bash ./ShellScripts/sysinfo.sh
+pranav        23  4.6  0.0   5080  3760 pts/0    Ss+  06:55   0:00 bash -lc ./Linux/capture_commands.sh >/dev/null && ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt && ./ShellScripts/backup.sh /home/pranav/DeveloperPortfolio > ShellScripts/backup_demo.txt && cat ShellScripts/backup_demo.txt
+root           1  1.0  0.0   3820  2752 hvc0     Sl+  06:55   0:00 /init
+root          22  0.0  0.0   3904  1420 ?        S    06:55   0:00 /init
 
 ======================================================================
  Report generated successfully.

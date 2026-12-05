@@ -2,91 +2,55 @@
  DeveloperPortfolio — Q1 Linux Command Outputs
  Student : Pranav Gupta (260160024), BCA (AI & DS), Section C
  Host    : LAPTOP-O1C0716G
- Shell   : /usr/bin/bash (GNU bash, version 5.3.15(2)-release (x86_64-pc-cygwin))
- Date    : 2026-12-05 12:14:07 IST
+ Shell   : /bin/bash (GNU bash, version 5.3.9(1)-release (x86_64-pc-linux-gnu))
+ Date    : 2026-12-05 06:55:36 UTC
 ======================================================================
 
 $ ls -la ~
-total 46067
-drwxr-xr-x 1 Subha Gupta 197609        0 Dec  5 11:05 .
-drwxr-xr-x 1 Subha Gupta 197609        0 Jan  8  2025 ..
-drwxr-xr-x 1 Subha Gupta 197609        0 May 23  2025 .VPNMaster
-drwxr-xr-x 1 Subha Gupta 197609        0 Jun  1  2025 .android
-drwxr-xr-x 1 Subha Gupta 197609        0 Oct 22 14:31 .antigravity-ide
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 24 19:28 .cache
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 24 19:28 .config
-drwxr-xr-x 1 Subha Gupta 197609        0 Dec  1 18:17 .copilot
-drwxr-xr-x 1 Subha Gupta 197609        0 Oct 22 14:31 .gemini
--rw-r--r-- 1 Subha Gupta 197609      251 Dec  5 11:00 .gitconfig
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 24 19:28 .local
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 29 14:16 .matplotlib
--rw-r--r-- 1 Subha Gupta 197609        7 Dec  5 10:54 .node_repl_history
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 15 14:20 .opencode
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 17 09:08 .opera
-drwxr-xr-x 1 Subha Gupta 197609        0 Oct  8 13:29 .vscode
-drwxr-xr-x 1 Subha Gupta 197609        0 May  7  2026 .vscode-insiders
-drwxr-xr-x 1 Subha Gupta 197609        0 May  7  2026 .vscode-insiders-shared
-drwxr-xr-x 1 Subha Gupta 197609        0 May  7  2026 .vscode-shared
-drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 AppData
-lrwxrwxrwx 1 Subha Gupta 197609       36 Jan  9  2025 Application Data -> /c/Users/Subha Gupta/AppData/Roaming
-drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Contacts
-lrwxrwxrwx 1 Subha Gupta 197609       64 Jan  9  2025 Cookies -> /c/Users/Subha Gupta/AppData/Local/Microsoft/Windows/INetCookies
-drwxr-xr-x 1 Subha Gupta 197609        0 Aug  1  2025 CrossDevice
-lrwxrwxrwx 1 Subha Gupta 197609       74 Dec  5 11:05 DeveloperPortfolio -> /c/Users/Subha Gupta/OneDrive/Documents/Default Project/DeveloperPortfolio
-drwxr-xr-x 1 Subha Gupta 197609        0 Dec  5 11:19 DeveloperPortfolio_Backups
-drwxr-xr-x 1 Subha Gupta 197609        0 Jan  8  2025 Documents
-drwxr-xr-x 1 Subha Gupta 197609        0 Dec  1 11:26 Downloads
-drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Favorites
-drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Links
-lrwxrwxrwx 1 Subha Gupta 197609       34 Jan  9  2025 Local Settings -> /c/Users/Subha Gupta/AppData/Local
-lrwxrwxrwx 1 Subha Gupta 197609       30 Jan  9  2025 My Documents -> /c/Users/Subha Gupta/Documents
--rw-r--r-- 1 Subha Gupta 197609 30670848 Dec  3 10:04 NTUSER.DAT
--rw-r--r-- 1 Subha Gupta 197609    73728 Nov  5 14:08 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TM.blf
--rw-r--r-- 1 Subha Gupta 197609     4096 Dec  3 10:04 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TM.blf.cnpf
--rw-r--r-- 1 Subha Gupta 197609   561152 Nov  5 14:08 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000001.regtrans-ms
--rw-r--r-- 1 Subha Gupta 197609     4096 Dec  3 10:04 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000001.regtrans-ms.cnpf
--rw-r--r-- 1 Subha Gupta 197609   561152 Sep 19 13:56 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000002.regtrans-ms
--rw-r--r-- 1 Subha Gupta 197609     4096 Dec  3 10:04 NTUSER.DAT{5d142352-cc91-11ef-b2e3-bba7ba608bd6}.TMContainer00000000000000000002.regtrans-ms.cnpf
-lrwxrwxrwx 1 Subha Gupta 197609       72 Jan  9  2025 NetHood -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Network Shortcuts
-drwxr-xr-x 1 Subha Gupta 197609        0 Dec  5 11:58 OneDrive
-lrwxrwxrwx 1 Subha Gupta 197609       72 Jan  9  2025 PrintHood -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
-lrwxrwxrwx 1 Subha Gupta 197609       61 Jan  9  2025 Recent -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Recent
-drwxr-xr-x 1 Subha Gupta 197609        0 Jan  9  2025 Saved Games
-drwxr-xr-x 1 Subha Gupta 197609        0 Jan  8  2025 Searches
-lrwxrwxrwx 1 Subha Gupta 197609       61 Jan  9  2025 SendTo -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/SendTo
-lrwxrwxrwx 1 Subha Gupta 197609       65 Jan  9  2025 Start Menu -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Start Menu
-lrwxrwxrwx 1 Subha Gupta 197609       64 Jan  9  2025 Templates -> /c/Users/Subha Gupta/AppData/Roaming/Microsoft/Windows/Templates
-drwxr-xr-x 1 Subha Gupta 197609        0 Jul  3 23:18 Videos
-drwxr-xr-x 1 Subha Gupta 197609        0 Jul 26 13:39 WPS Cloud
-drwxr-xr-x 1 Subha Gupta 197609        0 Jul 26 11:35 WPS Cloud Files
-drwxr-xr-x 1 Subha Gupta 197609        0 Mar 20  2026 WPSDrive
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 18 10:17 data handling python
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 25 21:55 iCloudDrive
-drwxr-xr-x 1 Subha Gupta 197609        0 Nov 25 21:55 iCloudPhotos
--rw-r--r-- 1 Subha Gupta 197609  7662592 Jan  9  2025 ntuser.dat.LOG1
--rw-r--r-- 1 Subha Gupta 197609  7504896 Jan  9  2025 ntuser.dat.LOG2
--rw-r--r-- 1 Subha Gupta 197609       20 Jan  9  2025 ntuser.ini
--rw-r--r-- 1 Subha Gupta 197609      976 Oct 22 14:00 prn.html
--rw-r--r-- 1 Subha Gupta 197609        0 Apr 11  2026 weather
+total 28
+drwxr-x--- 3 pranav pranav 4096 Dec  5 06:55 .
+drwxr-xr-x 3 root   root   4096 Dec  5 06:41 ..
+-rw-r--r-- 1 pranav pranav  220 Feb 13  2026 .bash_logout
+-rw-r--r-- 1 pranav pranav 3771 Feb 13  2026 .bashrc
+-rw-r--r-- 1 pranav pranav  807 Feb 13  2026 .profile
+lrwxrwxrwx 1 pranav pranav   78 Dec  5 06:45 DeveloperPortfolio -> /mnt/c/Users/Subha Gupta/OneDrive/Documents/Default Project/DeveloperPortfolio
+drwxr-xr-x 2 pranav pranav 4096 Dec  5 06:55 DeveloperPortfolio_Backups
 
 $ ps aux | head -10
-      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
-     2770    2760    2034      22376  ?         197609 12:14:07 /usr/bin/ps
-     2034       1    2034      11320  ?         197609 12:13:22 /usr/bin/bash
-     2771    2760    2034      16360  ?         197609 12:14:07 /usr/bin/bash
-     2760    2034    2034      27552  ?         197609 12:14:06 /usr/bin/bash
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  1.1  0.0   3820  2752 hvc0     Sl+  06:55   0:00 /init
+root           6  0.0  0.0   3820  2292 hvc0     Sl+  06:55   0:00 plan9 --control-socket 6 --log-level 4 --server-fd 7 --pipe-fd 9 --log-truncate
+root          21  0.0  0.0   3836  1492 ?        Ss   06:55   0:00 /init
+root          22  0.0  0.0   3904  1420 ?        S    06:55   0:00 /init
+pranav        23 10.0  0.0   5080  3760 pts/0    Ss+  06:55   0:00 bash -lc ./Linux/capture_commands.sh >/dev/null && ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt && ./ShellScripts/backup.sh /home/pranav/DeveloperPortfolio > ShellScripts/backup_demo.txt && cat ShellScripts/backup_demo.txt
+pranav        31  7.6  0.0   4948  3740 pts/0    S+   06:55   0:00 bash ./Linux/capture_commands.sh
+pranav        41  0.0  0.0   7160  4348 pts/0    R+   06:55   0:00 ps aux
+pranav        42  0.0  0.0  16304  7744 pts/0    S+   06:55   0:00 head -10
 
 $ df -h
-Filesystem            Size  Used Avail Use% Mounted on
-C:/Program Files/Git  219G  155G   64G  72% /
-D:                    257G 1006M  257G   1% /d
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         219G  156G   63G  72% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   32K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  4.0K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G     0  3.8G   0% /run/user
+none            3.8G   68K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   68K  3.8G   1% /mnt/wslg/doc
+C:\             219G  156G   63G  72% /mnt/c
+D:\             257G 1006M  257G   1% /mnt/d
 
 $ free -h
-free: command not found in this environment; values read from /proc/meminfo
                total        used        free      shared  buff/cache   available
-Mem:            15.6Gi       11.7Gi        4.0Gi        0.0Gi        0.0Gi        4.0Gi
-Swap:            2.9Gi        1.2Gi        1.7Gi
+Mem:           7.6Gi       454Mi       6.9Gi       3.6Mi       342Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
 
 ======================================================================
- End of captured output — 2026-12-05 12:14:07
+ End of captured output — 2026-12-05 06:55:36
 ======================================================================
