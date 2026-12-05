@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pranav Gupta — Developer Portfolio</title>
+<meta name="description" content="Developer portfolio of Pranav Gupta, BCA (AI & DS) student at K. R. Mangalam University. Linux, Bash, Git, APIs and full-stack foundations.">
+<style>
+  :root {
+    --bg: #07111f;
+    --bg-soft: #0d1b2e;
+    --card: rgba(15, 31, 51, 0.78);
+    --card-solid: #10233a;
+    --text: #e8f0fb;
+    --muted: #9db0c8;
+    --accent: #4cc9f0;
+    --accent-2: #7c5cff;
+    --accent-3: #2ee6a6;
+    --line: rgba(124, 153, 190, 0.22);
+    --shadow: 0 22px 60px rgba(0, 0, 0, 0.38);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    background:
+      radial-gradient(900px 500px at 12% -8%, rgba(76, 201, 240, 0.18), transparent 62%),
+      radial-gradient(800px 500px at 92% 4%, rgba(124, 92, 255, 0.18), transparent 60%),
+      var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+
+  nav {
+    position: sticky; top: 0; z-index: 20;
+    backdrop-filter: blur(14px);
+    background: rgba(7, 17, 31, 0.72);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    min-height: 66px; gap: 18px;
+  }
+  .brand { font-weight: 800; letter-spacing: 0.4px; color: var(--text); }
+  .brand span { color: var(--accent); }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.92rem; }
+  .nav-links a { color: var(--muted); }
+  .nav-links a:hover { color: var(--text); text-decoration: none; }
+
+  header.hero { padding: 78px 0 58px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-size: 0.78rem; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--accent-3); font-weight: 700;
+    border: 1px solid rgba(46, 230, 166, 0.35);
+    background: rgba(46, 230, 166, 0.08);
+    padding: 7px 13px; border-radius: 999px;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-3); box-shadow: 0 0 12px var(--accent-3); }
+  h1 {
+    font-size: clamp(2.5rem, 7vw, 5.1rem);
+    line-height: 1.02; margin: 20px 0 12px; letter-spacing: -2.2px;
+  }
+  h1 .grad {
+    background: linear-gradient(100deg, var(--accent), var(--accent-3) 48%, var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero-sub { font-size: clamp(1.02rem, 2vw, 1.22rem); color: var(--muted); max-width: 760px; margin: 0 0 24px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px 20px; color: var(--muted); font-size: 0.95rem; margin-bottom: 28px; }
+  .meta strong { color: var(--text); font-weight: 600; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 11px 18px; border-radius: 10px; font-weight: 700; font-size: 0.94rem;
+    border: 1px solid var(--line); color: var(--text); background: rgba(255,255,255,0.03);
+    transition: transform .16s ease, border-color .16s ease, background .16s ease;
+  }
+  .btn:hover { transform: translateY(-2px); text-decoration: none; border-color: var(--accent); }
+  .btn.primary {
+    background: linear-gradient(100deg, var(--accent), var(--accent-2));
+    border: 0; color: #06101d;
+  }
+
+  section { padding: 46px 0; border-top: 1px solid var(--line); }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; margin-bottom: 22px; }
+  h2 { font-size: clamp(1.55rem, 3.2vw, 2.1rem); margin: 0; letter-spacing: -0.6px; }
+  .kicker { color: var(--accent); font-size: 0.78rem; letter-spacing: 1.6px; text-transform: uppercase; font-weight: 800; }
+  .lead { color: var(--muted); max-width: 800px; }
+  .grid { display: grid; gap: 18px; }
+  .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .card h3 { margin: 0 0 8px; font-size: 1.08rem; }
+  .card p { color: var(--muted); margin: 0 0 12px; font-size: 0.96rem; }
+  .card .links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.92rem; font-weight: 600; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 9px; }
+  .skill {
+    font-size: 0.9rem; padding: 7px 12px; border-radius: 999px;
+    border: 1px solid var(--line); background: rgba(255,255,255,0.035);
+    color: #d6e3f5;
+  }
+  .skill b { color: var(--accent); font-weight: 700; }
+
+  .project-card { position: relative; overflow: hidden; }
+  .project-card::before {
+    content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--accent-3));
+  }
+  .project-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .pill { font-size: 0.72rem; letter-spacing: 0.8px; text-transform: uppercase; font-weight: 800; color: var(--accent-3); border: 1px solid rgba(46,230,166,.35); padding: 4px 9px; border-radius: 999px; white-space: nowrap; }
+  ul.clean { margin: 4px 0 14px 18px; padding: 0; color: var(--muted); font-size: 0.94rem; }
+  ul.clean li { margin-bottom: 5px; }
+
+  .timeline { display: grid; gap: 12px; }
+  .step { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; }
+  .num {
+    width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+    font-weight: 800; font-size: 0.82rem; color: #06101d;
+    background: linear-gradient(135deg, var(--accent), var(--accent-3));
+  }
+  .step h4 { margin: 2px 0 2px; font-size: 0.98rem; }
+  .step p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+
+  .contact-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 18px; align-items: stretch; }
+  .contact-card { display: flex; flex-direction: column; justify-content: space-between; }
+  .contact-line { display: flex; align-items: center; gap: 10px; margin: 10px 0; color: var(--muted); }
+  .contact-line strong { color: var(--text); }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .badge { font-size: 0.78rem; color: var(--muted); border: 1px solid var(--line); padding: 4px 9px; border-radius: 999px; }
+
+  footer { border-top: 1px solid var(--line); padding: 26px 0 38px; color: var(--muted); font-size: 0.88rem; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+
+  @media (max-width: 820px) {
+    .grid.two, .grid.three, .contact-grid { grid-template-columns: 1fr; }
+    header.hero { padding-top: 54px; }
+    .nav-links { gap: 12px; font-size: 0.85rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <div class="brand">Pranav<span>.</span>Gupta</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Open to internships &amp; collaboration</span>
+    <h1>Building clean systems,<br><span class="grad">one commit at a time.</span></h1>
+    <p class="hero-sub">
+      I am a first-year BCA (AI &amp; DS) student at K. R. Mangalam University.
+      This portfolio is my working proof: Linux fundamentals, Bash automation,
+      real API data, Git history and a deployed web page — not just certificates.
+    </p>
+    <div class="meta">
+      <span><strong>Pranav Gupta</strong> · Roll 260160024</span>
+      <span><strong>BCA (AI &amp; DS)</strong>, Section C</span>
+      <span><strong>Batch 2026–2029</strong></span>
+      <span><strong>Gurugram, India</strong></span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/Pranavgupta1980/DeveloperPortfolio">View DeveloperPortfolio</a>
+      <a class="btn" href="https://github.com/Pranavgupta1980">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/pranav-gupta-1a8356254">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">01 — About</div><h2>Curious by default, methodical by practice.</h2></div>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h3>Who I am</h3>
+        <p>
+          I am learning computer science by building in public. My current toolkit
+          is Linux, Bash, Python, Git/GitHub, REST APIs and Markdown. I like the
+          moment a messy manual task becomes a script that runs the same way every
+          time, and I document what I learn so the next person can reproduce it.
+        </p>
+        <p>
+          My immediate goal is an internship where I can contribute to a real
+          codebase, review code with a mentor, and grow into a full-stack developer
+          who can ship secure, tested features.
+        </p>
+      </div>
+      <div class="card">
+        <h3>What I am working on</h3>
+        <ul class="clean">
+          <li><strong>DeveloperPortfolio</strong> — this capstone: Linux audit, Bash tools, API evidence, resume and a live site.</li>
+          <li><strong>DSA &amp; databases</strong> — arrays, maps, trees, SQL joins, normalisation and query plans.</li>
+          <li><strong>Full-stack foundations</strong> — HTML/CSS, JavaScript, React and Node/Express next.</li>
+          <li><strong>Cloud</strong> — AWS Cloud Practitioner planned for Semester 2.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">02 — Skills</div><h2>A practical, growing toolkit.</h2></div>
+    </div>
+    <div class="card">
+      <div class="skills">
+        <span class="skill"><b>Linux</b> · files, permissions, pipes</span>
+        <span class="skill"><b>Bash</b> · automation, logs, backups</span>
+        <span class="skill"><b>Python</b> · scripting, JSON, APIs</span>
+        <span class="skill"><b>Git</b> · commits, branches, history</span>
+        <span class="skill"><b>GitHub</b> · repos, README, Pages</span>
+        <span class="skill"><b>REST APIs</b> · HTTP, JSON, status codes</span>
+        <span class="skill"><b>jq</b> · field extraction, filters</span>
+        <span class="skill"><b>Markdown</b> · technical documentation</span>
+        <span class="skill"><b>HTML/CSS</b> · responsive layouts</span>
+        <span class="skill"><b>SQL</b> · fundamentals (learning)</span>
+        <span class="skill"><b>Problem solving</b> · DSA practice</span>
+        <span class="skill"><b>Communication</b> · demos, writing</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">03 — Projects</div><h2>Evidence over adjectives.</h2></div>
+    </div>
+    <div class="grid two">
+      <article class="card project-card">
+        <div class="project-top">
+          <h3>DeveloperPortfolio</h3>
+          <span class="pill">Featured capstone</span>
+        </div>
+        <p>
+          A complete beginner developer ecosystem portfolio: a documented Linux
+          system profile, two production-style Bash scripts (system report and
+          timestamped backup), real GitHub and JSONPlaceholder API data, a
+          one-page resume, a learning roadmap and this GitHub Pages site.
+        </p>
+        <ul class="clean">
+          <li>Binary conversion worked by hand: 75₁₀ = 1001011₂ and 110101₂ = 53₁₀.</li>
+          <li>Backup utility creates <code>backup_YYYY-MM-DD_HH-MM-SS.tar.gz</code> with a persistent log.</li>
+          <li>API evidence includes the exact <code>jq</code> filter and observed 200/404 responses.</li>
+          <li>Clean Conventional Commit history with one commit per capstone stage.</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/Pranavgupta1980/DeveloperPortfolio">Repository →</a>
+          <a href="https://pranavgupta1980.github.io/DeveloperPortfolio">Live site →</a>
+        </div>
+      </article>
+
+      <article class="card project-card">
+        <div class="project-top">
+          <h3>SwiftCart Delivery Analytics</h3>
+          <span class="pill">Data / ML</span>
+        </div>
+        <p>
+          An end-to-end Python analytics case study that predicts delivery delays.
+          It covers cleaning, feature engineering, model comparison, EDA figures,
+          a dashboard, a test suite and a published PDF report.
+        </p>
+        <ul class="clean">
+          <li>Reproducible pipeline with versioned data and a SHA-256 manifest.</li>
+          <li>Interactive dashboard and static figures for non-technical readers.</li>
+          <li>Documented results and limitations, not only model accuracy.</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/Pranavgupta1980/swiftcart-delivery-analytics">Repository →</a>
+        </div>
+      </article>
+    </div>
+
+    <div style="height:18px"></div>
+
+    <div class="grid three">
+      <div class="card">
+        <div class="kicker">Q1 · CO1</div>
+        <h3>Linux &amp; system documentation</h3>
+        <p>Hardware profile, kernel evidence, command outputs and a manual binary conversion.</p>
+      </div>
+      <div class="card">
+        <div class="kicker">Q2 · CO2</div>
+        <h3>Shell automation</h3>
+        <p>Executable <code>sysinfo.sh</code> and <code>backup.sh</code>, tested with real output and screenshots.</p>
+      </div>
+      <div class="card">
+        <div class="kicker">Q3 · CO3</div>
+        <h3>Git &amp; API interaction</h3>
+        <p>Public repository quality, conventional commits, saved JSON and a documented <code>jq</code> workflow.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">04 — Roadmap</div><h2>From foundations to full-stack.</h2></div>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <div class="timeline">
+          <div class="step"><div class="num">1</div><div><h4>Semester 1 — foundations (now)</h4><p>Linux, Bash, Git/GitHub, APIs, documentation and this capstone.</p></div></div>
+          <div class="step"><div class="num">2</div><div><h4>Semester 2 — core CS</h4><p>DSA, DBMS/SQL, web basics and the AWS Cloud Practitioner certification.</p></div></div>
+          <div class="step"><div class="num">3</div><div><h4>Semester 3 — full-stack depth</h4><p>React, Node/Express, PostgreSQL, authentication and a production-style app.</p></div></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>How I learn</h3>
+        <p>
+          I follow the 70-20-10 rule: most time building, some time reviewing with
+          peers, and a small amount reading tutorials. Every semester ends with a
+          shippable artefact, a metric and a short retrospective.
+        </p>
+        <div class="badge-row">
+          <span class="badge">70% building</span>
+          <span class="badge">20% review</span>
+          <span class="badge">10% reading</span>
+          <span class="badge">Weekly commits</span>
+          <span class="badge">Public notes</span>
+        </div>
+        <p style="margin-top:14px"><a href="https://github.com/Pranavgupta1980/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md">Read the full roadmap →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">05 — Contact</div><h2>Let’s build something useful.</h2></div>
+    </div>
+    <div class="contact-grid">
+      <div class="card contact-card">
+        <div>
+          <h3>Open to internships and student collaborations</h3>
+          <p>If you are hiring for a front-end, back-end or data-focused internship, I would be glad to share a walkthrough of this repository and my learning plan.</p>
+        </div>
+        <div class="badge-row">
+          <span class="badge">Gurugram, India</span>
+          <span class="badge">English / Hindi</span>
+          <span class="badge">Available for projects</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Find me online</h3>
+        <div class="contact-line"><strong>GitHub</strong> <a href="https://github.com/Pranavgupta1980">github.com/Pranavgupta1980</a></div>
+        <div class="contact-line"><strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/pranav-gupta-1a8356254">linkedin.com/in/pranav-gupta-1a8356254</a></div>
+        <div class="contact-line"><strong>Repository</strong> <a href="https://github.com/Pranavgupta1980/DeveloperPortfolio">DeveloperPortfolio</a></div>
+        <div class="contact-line"><strong>Website</strong> <a href="https://pranavgupta1980.github.io/DeveloperPortfolio">pranavgupta1980.github.io/DeveloperPortfolio</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;width:100%">
+    <span>© 2026 Pranav Gupta · BCA (AI &amp; DS), K. R. Mangalam University</span>
+    <span>Built with HTML, CSS and GitHub Pages.</span>
+  </div>
+</footer>
+
+</body>
+</html>
