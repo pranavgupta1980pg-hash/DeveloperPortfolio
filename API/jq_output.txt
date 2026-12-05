@@ -1,0 +1,23 @@
+﻿DeveloperPortfolio - Q3 API evidence
+Captured: 2026-12-05 11:06:15
+
+$ curl https://api.github.com/users/Pranavgupta1980 > API/github_profile.json
+HTTP status: 200
+
+$ cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
+{
+  "name": null,
+  "repos": 2,
+  "followers": 0,
+  "joined": "2026-05-07T08:47:48Z"
+}
+
+$ curl https://jsonplaceholder.typicode.com/posts > API/sample_posts.json
+HTTP status: 200
+
+$ cat API/sample_posts.json | jq length
+100
+
+HTTP status demonstration
+GET https://api.github.com/users/Pranavgupta1980 -> 200
+GET https://api.github.com/repos/Pranavgupta1980/this-repo-does-not-exist -> 404
