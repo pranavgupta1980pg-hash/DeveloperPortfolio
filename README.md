@@ -1,0 +1,364 @@
+﻿# DeveloperPortfolio
+
+**Pranav Gupta** · BCA (Artificial Intelligence &amp; Data Science) · Section C  
+**Roll number:** 260160024 · **Batch:** 2026–2029  
+**University:** K. R. Mangalam University, School of Engineering &amp; Technology (SOET)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Pranavgupta1980-181717?logo=github)](https://github.com/Pranavgupta1980)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pranav--gupta--1a8356254-0A66C2?logo=linkedin)](https://www.linkedin.com/in/pranav-gupta-1a8356254)
+[![Live site](https://img.shields.io/badge/GitHub%20Pages-Live-2ea44f?logo=githubpages)](https://pranavgupta1980.github.io/DeveloperPortfolio)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+A beginner developer ecosystem portfolio that connects four kinds of evidence:
+the machine I work on, the scripts I write, the APIs I can consume, and the
+professional profile I am building. Every claim below has a file, a command or
+a screenshot behind it.
+
+> **Live portfolio:** <https://pranavgupta1980.github.io/DeveloperPortfolio>
+
+## What is inside
+
+| Folder | Question | Evidence |
+|---|---|---|
+| [`Linux/`](Linux/) | **Q1 — CO1** | System profile, required command outputs, binary conversion and a reproducible collector. |
+| [`ShellScripts/`](ShellScripts/) | **Q2 — CO2** | Executable `sysinfo.sh` and `backup.sh`, real output files and screenshots. |
+| [`API/`](API/) | **Q3 — CO3** | GitHub Users + JSONPlaceholder JSON, `jq` extraction, Python client and a written API summary. |
+| [`Portfolio/`](Portfolio/) | **Q4 — CO4** | One-page resume PDF, semester-wise roadmap, GitHub/LinkedIn profile evidence and website source. |
+| [`Screenshots/`](Screenshots/) | All sections | Terminal, API, profile, website and resume evidence. |
+| [`index.html`](index.html) | Q4 — CO4 | Responsive GitHub Pages portfolio. |
+
+## Repository structure
+
+```text
+DeveloperPortfolio/
+├── Linux/
+│   ├── system_profile.md
+│   ├── commands_output.txt
+│   ├── capture_commands.sh
+│   ├── collect_system_info.sh
+│   ├── command_reference.md
+│   ├── ubuntu_capture_guide.md
+│   └── README.md
+├── ShellScripts/
+│   ├── sysinfo.sh
+│   ├── backup.sh
+│   ├── sysinfo_output.txt
+│   ├── backup_demo.txt
+│   ├── system_info.sh
+│   ├── backup_home.sh
+│   ├── health_check.sh
+│   ├── log_analyzer.sh
+│   ├── log_cleanup.sh
+│   ├── run_all.sh
+│   ├── lib/common.sh
+│   ├── sample_data/
+│   ├── tests/test_scripts.sh
+│   └── README.md
+├── API/
+│   ├── github_profile.json
+│   ├── sample_posts.json
+│   ├── jq_output.txt
+│   ├── api_summary.md
+│   ├── api_commands.sh
+│   ├── api_fetch.py
+│   ├── github_api.py
+│   ├── samples/
+│   ├── tests/test_github_api.py
+│   └── README.md
+├── Portfolio/
+│   ├── resume.pdf
+│   ├── resume.html
+│   ├── learning_roadmap.md
+│   ├── github_profile.md
+│   ├── linkedin_profile.md
+│   └── README.md
+├── Screenshots/
+│   ├── linux_commands.png
+│   ├── sysinfo_demo.png
+│   ├── backup_demo.png
+│   ├── api_demo.png
+│   ├── github_profile.png
+│   ├── linkedin_profile.png
+│   ├── portfolio_website.png
+│   ├── resume_preview.png
+│   └── README.md
+├── scripts/
+│   └── publish.ps1
+├── .gitignore
+├── .gitattributes
+├── LICENSE
+├── PUBLISH.md
+├── index.html
+└── README.md
+```
+
+## Q1 — Linux commands and system documentation (CO1)
+
+The workstation is an HP Victus 15 with a **12th Gen Intel Core i5-12450H**
+(8 cores / 12 logical processors), **16 GB RAM**, a **512 GB Samsung NVMe SSD**
+and **Windows 11 Home Single Language** (build 26300). The full two-column
+specification table, the command evidence and the environment note are in
+[`Linux/system_profile.md`](Linux/system_profile.md).
+
+**Binary conversion**
+
+| Conversion | Working | Result |
+|---|---|---|
+| Decimal 75 → binary | 75÷2=37 R1 · 37÷2=18 R1 · 18÷2=9 R0 · 9÷2=4 R1 · 4÷2=2 R0 · 2÷2=1 R0 · 1÷2=0 R1 | **1001011₂** |
+| Binary 110101 → decimal | 1×32 + 1×16 + 0×8 + 1×4 + 0×2 + 1×1 | **53₁₀** |
+
+Computers use binary because digital circuits have two stable voltage states,
+which makes storage and logic simpler and more reliable than multi-level
+circuits.
+
+**Required command outputs:** [`Linux/commands_output.txt`](Linux/commands_output.txt)  
+**Screenshot:** [`Screenshots/linux_commands.png`](Screenshots/linux_commands.png)
+
+![Q1 — Linux command outputs](Screenshots/linux_commands.png)
+
+> **Environment note.** The laptop has no WSL distribution, so `lscpu`, `free`
+> and `lsblk` are not available in Git Bash. The specification table states this
+> and uses native CIM/PowerShell equivalents for those three values; everything
+> else was captured in a real Bash shell. `Linux/collect_system_info.sh` runs the
+> canonical Linux commands unchanged on Ubuntu. The 15-minute Linux re-capture
+> procedure is in [`Linux/ubuntu_capture_guide.md`](Linux/ubuntu_capture_guide.md).
+
+## Q2 — Shell scripting and automation (CO2)
+
+Both scripts are executable, include an author comment and validate their
+inputs. They run without errors on Git Bash and use the primary Linux commands
+when available.
+
+### `sysinfo.sh`
+
+```bash
+chmod +x ShellScripts/sysinfo.sh
+./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt
+```
+
+The report includes the student header, CPU model, core count, memory usage,
+the top three CPU processes and the footer **“Report generated successfully.”**
+
+**Output:** [`ShellScripts/sysinfo_output.txt`](ShellScripts/sysinfo_output.txt)  
+**Screenshot:** [`Screenshots/sysinfo_demo.png`](Screenshots/sysinfo_demo.png)
+
+![Q2 — sysinfo.sh report](Screenshots/sysinfo_demo.png)
+
+### `backup.sh`
+
+```bash
+chmod +x ShellScripts/backup.sh
+./ShellScripts/backup.sh ~/DeveloperPortfolio
+```
+
+It creates `~/DeveloperPortfolio_Backups/backup_YYYY-MM-DD_HH-MM-SS.tar.gz`,
+prints the archive name and size, and appends a timestamped success line to
+`~/DeveloperPortfolio_Backups/backup.log`. With no argument it prints exactly:
+
+```text
+Usage: ./backup.sh <folder>
+```
+
+**Output:** [`ShellScripts/backup_demo.txt`](ShellScripts/backup_demo.txt)  
+**Screenshot:** [`Screenshots/backup_demo.png`](Screenshots/backup_demo.png)
+
+![Q2 — backup.sh success message](Screenshots/backup_demo.png)
+
+## Q3 — GitHub repository and API interaction (CO3)
+
+### Repository quality
+
+- Public repository named exactly **DeveloperPortfolio**.
+- `.gitignore` covers `__pycache__/`, `*.pyc`, `.env` and `.DS_Store`.
+- **14 Conventional Commits** (one per stage, not one giant commit).
+- Root README introduces the portfolio, lists all four sections and links to
+  GitHub and LinkedIn.
+- All five required folders are present.
+
+```bash
+git log --oneline
+```
+
+### API evidence
+
+| File | Source |
+|---|---|
+| [`API/github_profile.json`](API/github_profile.json) | `https://api.github.com/users/Pranavgupta1980` |
+| [`API/sample_posts.json`](API/sample_posts.json) | `https://jsonplaceholder.typicode.com/posts` |
+| [`API/jq_output.txt`](API/jq_output.txt) | Exact commands + 200/404 status codes |
+| [`API/api_summary.md`](API/api_summary.md) | REST explanation, status codes and the jq filter explained |
+
+```bash
+curl https://api.github.com/users/Pranavgupta1980 > API/github_profile.json
+cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
+
+curl https://jsonplaceholder.typicode.com/posts > API/sample_posts.json
+cat API/sample_posts.json | jq length
+```
+
+Observed output:
+
+```json
+{
+  "name": null,
+  "repos": 2,
+  "followers": 0,
+  "joined": "2026-05-07T08:47:48Z"
+}
+```
+
+```text
+100
+```
+
+`"name": null` is correct: the GitHub profile has no public display name set,
+and the portfolio documents that instead of hiding it. The JSONPlaceholder
+collection contains 100 posts. A missing repository returns **404**, while both
+successful requests return **200**.
+
+**Screenshot:** [`Screenshots/api_demo.png`](Screenshots/api_demo.png)
+
+![Q3 — curl and jq evidence](Screenshots/api_demo.png)
+
+## Q4 — Developer portfolio and career roadmap (CO4)
+
+### Resume
+
+[`Portfolio/resume.pdf`](Portfolio/resume.pdf) is a one-page, single-column,
+ATS-friendly resume with clickable GitHub and LinkedIn URLs, education,
+categorised technical skills, the DeveloperPortfolio project and a planned AWS
+certification. The editable source is [`Portfolio/resume.html`](Portfolio/resume.html).
+
+![Resume preview](Screenshots/resume_preview.png)
+
+### Learning roadmap
+
+[`Portfolio/learning_roadmap.md`](Portfolio/learning_roadmap.md) covers:
+
+- **Semester 1 (current):** Linux, Bash, Git/GitHub, APIs/JSON, Markdown and
+  this capstone as the first integrated milestone.
+- **Semester 2:** data structures, DBMS/SQL, web basics and Python practice.
+- **Semester 3 onwards:** **Full-Stack Development with AI** — React,
+  Node/Express, PostgreSQL, Docker, CI/CD and LLM integration.
+- **Certification before the end of Semester 2:** **AWS Certified Cloud
+  Practitioner (CLF-C02)**, target 30 April 2027.
+
+### GitHub profile
+
+**Profile:** <https://github.com/Pranavgupta1980>  
+**Screenshot:** [`Screenshots/github_profile.png`](Screenshots/github_profile.png)  
+**Setup guide + profile README:** [`Portfolio/github_profile.md`](Portfolio/github_profile.md)
+
+![GitHub profile](Screenshots/github_profile.png)
+
+### LinkedIn profile
+
+**Profile:** <https://www.linkedin.com/in/pranav-gupta-1a8356254>  
+**Screenshot:** [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png)  
+**Headline, About and project entry:** [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md)
+
+![LinkedIn profile](Screenshots/linkedin_profile.png)
+
+> **Honest note:** LinkedIn serves a sign-in wall to automated browsers. The
+> committed image is a profile preview built from the public profile data; the
+> exact fields and a one-minute replacement procedure are documented in
+> `Portfolio/linkedin_profile.md`. The GitHub image is a live public capture;
+> update it after adding the bio, profile README and pinned repository.
+
+### GitHub Pages website
+
+The root [`index.html`](index.html) contains:
+
+- name, university and batch in the header;
+- an About Me paragraph;
+- a skills section with badges;
+- project cards for **DeveloperPortfolio** and SwiftCart, each with a GitHub link;
+- a contact section with GitHub, LinkedIn, repository and live-site URLs.
+
+**Live URL:** <https://pranavgupta1980.github.io/DeveloperPortfolio>
+
+![Portfolio website](Screenshots/portfolio_website.png)
+
+**Deploy:** Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
+Wait 2–3 minutes, then open the URL above.
+
+## How to run
+
+```bash
+git clone https://github.com/Pranavgupta1980/DeveloperPortfolio.git
+cd DeveloperPortfolio
+
+chmod +x Linux/*.sh ShellScripts/*.sh API/*.sh
+
+./Linux/capture_commands.sh
+./Linux/collect_system_info.sh
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh ~/DeveloperPortfolio
+./ShellScripts/tests/test_scripts.sh
+
+./API/api_commands.sh      # requires curl and jq
+python API/api_fetch.py    # Python-only alternative
+python API/github_api.py   # extended client: pagination, retries, summary
+```
+
+> Before the repository is published, run the same commands from the local
+> folder; `git clone` only works after step 1 of [`PUBLISH.md`](PUBLISH.md).
+
+## Publishing
+
+The repository is prepared locally and the commit history is complete. To make
+it public and turn on GitHub Pages:
+
+```powershell
+gh auth login
+powershell -ExecutionPolicy Bypass -File scripts/publish.ps1
+```
+
+Manual commands, verification steps and troubleshooting are in
+[`PUBLISH.md`](PUBLISH.md). The target URLs are:
+
+- Repository — <https://github.com/Pranavgupta1980/DeveloperPortfolio>
+- Live site — <https://pranavgupta1980.github.io/DeveloperPortfolio>
+
+## Commit history
+
+The work was committed question by question, as required:
+
+```text
+chore: initialise DeveloperPortfolio repository
+docs: add system profile and Linux command outputs
+feat: add portable Linux system evidence collector
+feat: add sysinfo.sh system report
+feat: add backup.sh folder backup utility
+feat: add extended shell automation toolkit
+test: capture sysinfo and backup script output
+data: add GitHub and JSONPlaceholder API responses and summary
+feat: add paginated GitHub client and offline tests
+docs: add technical resume PDF
+docs: add personalised learning roadmap
+docs: add GitHub and LinkedIn profile screenshots
+feat: add GitHub Pages portfolio website
+docs: finalise README and publishing guide
+```
+
+## Profiles
+
+| Platform | URL |
+|---|---|
+| GitHub | <https://github.com/Pranavgupta1980> |
+| LinkedIn | <https://www.linkedin.com/in/pranav-gupta-1a8356254> |
+| Live portfolio | <https://pranavgupta1980.github.io/DeveloperPortfolio> |
+| Repository | <https://github.com/Pranavgupta1980/DeveloperPortfolio> |
+
+## Academic integrity
+
+All scripts, documentation, screenshots and analysis in this repository were
+produced by **Pranav Gupta** for the DeveloperPortfolio capstone. API responses
+come from the public GitHub and JSONPlaceholder services and are stored exactly
+as received. The lecture material from K. R. Mangalam University informed the
+structure of the resume, roadmap and profile guidance; the implementation and
+wording are original.
+
+## License
+
+[MIT](LICENSE) © 2026 Pranav Gupta
