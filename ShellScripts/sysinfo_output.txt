@@ -1,0 +1,35 @@
+======================================================================
+                 DEVELOPER SYSTEM INFORMATION REPORT
+======================================================================
+ Name       : Pranav Gupta
+ Roll No.   : 260160024 (Section C)
+ Course     : BCA (AI & DS)
+ University : K.R. Mangalam University
+ Generated  : Saturday, 05 December 2026, 11:05:13 AM IST
+======================================================================
+
+CPU
+  Model      : 12th Gen Intel(R) Core(TM) i5-12450H
+  Logical CPUs: 12
+
+MEMORY
+  Source     : /proc/meminfo (available estimated from free + cache)
+  Total      : 15.6 GiB
+  Used       : 10.5 GiB (67.3%)
+  Free       : 5.1 GiB
+  Available  : 5.1 GiB
+
+TOP 3 PROCESSES BY CPU USAGE
+  Source: Windows process table (ps aux has no CPU column in Git Bash)
+
+Name             Id        CPU MemoryMB
+----             --        --- --------
+QHSafeTray    10468 233.984375     69.2
+explorer      10672    97.1875    671.6
+BingWallpaper  4804  94.140625    125.4
+
+
+
+======================================================================
+ Report generated successfully.
+======================================================================

@@ -1,0 +1,5 @@
+Backup completed successfully.
+Archive : backup_2026-12-05_11-19-50.tar.gz
+Location: ~/DeveloperPortfolio_Backups
+Size    : 1.2M
+Log     : ~/DeveloperPortfolio_Backups/backup.log
