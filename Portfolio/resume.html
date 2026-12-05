@@ -1,0 +1,214 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pranav Gupta — Resume</title>
+<style>
+  :root {
+    --ink: #172033;
+    --muted: #526079;
+    --accent: #1a5fb4;
+    --line: #c9d4e4;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    background: #fff;
+    font-size: 9.7pt;
+    line-height: 1.34;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 12mm 15mm 10mm;
+  }
+  header {
+    border-bottom: 2.4px solid var(--accent);
+    padding-bottom: 7px;
+    margin-bottom: 9px;
+  }
+  h1 {
+    font-size: 25pt;
+    line-height: 1;
+    margin: 0 0 3px;
+    letter-spacing: 0.4px;
+  }
+  .role {
+    font-size: 10.5pt;
+    font-weight: 600;
+    color: var(--accent);
+    margin: 0 0 4px;
+  }
+  .contact {
+    font-size: 8.9pt;
+    color: var(--muted);
+  }
+  .contact a { color: var(--accent); text-decoration: none; }
+  .contact span { margin: 0 5px; color: #9aa7ba; }
+  h2 {
+    font-size: 10.2pt;
+    text-transform: uppercase;
+    letter-spacing: 1.1px;
+    color: var(--accent);
+    margin: 10px 0 5px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--line);
+  }
+  p { margin: 0 0 4px; }
+  ul { margin: 2px 0 4px 17px; padding: 0; }
+  li { margin: 0 0 2px; }
+  .two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .entry { margin-bottom: 6px; }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: baseline;
+  }
+  .entry-title { font-weight: 700; font-size: 10pt; }
+  .entry-sub { color: var(--muted); font-size: 8.9pt; font-style: italic; }
+  .entry-date { color: var(--muted); font-size: 8.6pt; white-space: nowrap; }
+  .skills p { margin-bottom: 2px; }
+  .skills strong { color: var(--ink); }
+  .tag {
+    display: inline-block;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 1px 5px;
+    margin: 0 3px 3px 0;
+    font-size: 8.4pt;
+    color: #29364d;
+    background: #f7f9fc;
+  }
+  .small { font-size: 8.6pt; color: var(--muted); }
+  .project-link { color: var(--accent); text-decoration: none; font-size: 8.5pt; }
+  .footer {
+    margin-top: 8px;
+    border-top: 1px solid var(--line);
+    padding-top: 4px;
+    font-size: 8pt;
+    color: var(--muted);
+    text-align: center;
+  }
+  @page { size: A4; margin: 0; }
+  @media print {
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { page-break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>PRANAV GUPTA</h1>
+    <p class="role">BCA (Artificial Intelligence &amp; Data Science) · Aspiring Full-Stack Developer</p>
+    <div class="contact">
+      Gurugram, Haryana, India
+      <span>|</span>
+      <a href="mailto:ruchika.gupta0780@gmail.com">ruchika.gupta0780@gmail.com</a>
+      <span>|</span>
+      <a href="https://github.com/Pranavgupta1980">github.com/Pranavgupta1980</a>
+      <span>|</span>
+      <a href="https://www.linkedin.com/in/pranav-gupta-1a8356254">linkedin.com/in/pranav-gupta-1a8356254</a>
+      <br>
+      Portfolio: <a href="https://pranavgupta1980.github.io/DeveloperPortfolio">pranavgupta1980.github.io/DeveloperPortfolio</a>
+    </div>
+  </header>
+
+  <h2>Profile</h2>
+  <p>
+    First-year BCA (AI &amp; DS) student at K. R. Mangalam University with hands-on
+    practice in Linux, Bash automation, Git/GitHub, REST APIs and Markdown
+    documentation. Built and published a complete developer portfolio that
+    combines a system audit, two production-style shell scripts, live API data
+    and a GitHub Pages site. Looking for an internship where I can turn
+    structured learning into reliable, tested software.
+  </p>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="entry-head">
+      <div>
+        <div class="entry-title">K. R. Mangalam University, SOET — Gurugram, Haryana</div>
+        <div class="entry-sub">Bachelor of Computer Applications (BCA), Artificial Intelligence &amp; Data Science</div>
+      </div>
+      <div class="entry-date">2026 – 2029 (expected)</div>
+    </div>
+    <p class="small">Roll number 260160024 · Section C · Semester 1 · Coursework: programming fundamentals, Linux, data handling, mathematics for computing.</p>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><strong>Languages:</strong> Python, Bash, SQL (fundamentals), HTML/CSS, JavaScript (basics)</p>
+    <p><strong>Systems &amp; tools:</strong> Linux/Git Bash, Windows, Git, GitHub, VS Code, Markdown, curl, jq</p>
+    <p><strong>Data &amp; APIs:</strong> REST APIs, JSON, HTTP status codes, data validation, JSONPlaceholder, GitHub API</p>
+    <p><strong>Practices:</strong> Conventional Commits, README-driven documentation, shell automation, backup and logging, ATS-friendly technical writing</p>
+    <p>
+      <span class="tag">Python</span><span class="tag">Bash</span><span class="tag">Linux</span>
+      <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">REST API</span>
+      <span class="tag">JSON</span><span class="tag">jq</span><span class="tag">Markdown</span>
+      <span class="tag">HTML/CSS</span>
+    </p>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="entry-head">
+      <div class="entry-title">DeveloperPortfolio — Developer Ecosystem Portfolio</div>
+      <div class="entry-date">Dec 2026</div>
+    </div>
+    <div class="project-link">
+      <a class="project-link" href="https://github.com/Pranavgupta1980/DeveloperPortfolio">github.com/Pranavgupta1980/DeveloperPortfolio</a>
+    </div>
+    <ul>
+      <li>Documented the workstation's CPU, RAM, storage and OS in a structured Linux system profile, including a step-by-step binary conversion (75₁₀ = 1001011₂).</li>
+      <li>Wrote two executable Bash tools: a system report generator and a timestamped <code>tar.gz</code> backup utility with validation, success reporting and a persistent audit log.</li>
+      <li>Consumed the GitHub Users and JSONPlaceholder REST APIs with <code>curl</code>/<code>jq</code> and a standard-library Python client; documented 200/404 behaviour and field extraction.</li>
+      <li>Published a responsive GitHub Pages portfolio, a one-page ATS-friendly resume and a measurable semester-wise learning roadmap.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <div class="entry-title">SwiftCart Delivery Analytics — Data &amp; ML Case Study</div>
+      <div class="entry-date">Nov 2026</div>
+    </div>
+    <div class="project-link">
+      <a class="project-link" href="https://github.com/Pranavgupta1980/swiftcart-delivery-analytics">github.com/Pranavgupta1980/swiftcart-delivery-analytics</a>
+    </div>
+    <ul>
+      <li>Built an end-to-end Python analysis pipeline for delivery-delay prediction, from data cleaning and feature engineering to model comparison and reporting.</li>
+      <li>Produced EDA figures, a dashboard, a reproducible test suite and a PDF case-study report; published the repository with a clear README and run instructions.</li>
+    </ul>
+  </div>
+
+  <h2>Certifications &amp; Continuous Learning</h2>
+  <ul>
+    <li><strong>Planned — AWS Certified Cloud Practitioner (CLF-C02):</strong> target April 2027; cloud concepts, security, pricing and shared responsibility model.</li>
+    <li><strong>In progress — CS50x / freeCodeCamp:</strong> programming fundamentals and responsive web design practice alongside semester coursework.</li>
+    <li><strong>Practice:</strong> LeetCode problem solving, Git/GitHub collaboration, and weekly technical notes written in Markdown.</li>
+  </ul>
+
+  <h2>Additional</h2>
+  <p class="small">
+    <strong>Languages:</strong> English, Hindi &nbsp;·&nbsp;
+    <strong>Interests:</strong> full-stack development, AI-assisted products, developer tooling, open source &nbsp;·&nbsp;
+    <strong>Availability:</strong> internship / project collaboration
+  </p>
+
+  <div class="footer">
+    Pranav Gupta · 260160024 · BCA (AI &amp; DS), K. R. Mangalam University · GitHub and LinkedIn links are clickable in this PDF.
+  </div>
+
+</div>
+</body>
+</html>
