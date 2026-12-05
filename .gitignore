@@ -1,0 +1,29 @@
+# Operating system noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Local scratch files
+*.tmp
+*.bak
+~$*
+
+# Generated shell output (re-created by ShellScripts/run_all.sh)
+ShellScripts/sample_output/
+
+# Generated Q1 report (re-created by Linux/collect_system_info.sh)
+Linux/outputs/
