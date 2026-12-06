@@ -49,13 +49,13 @@ The roadmap covers:
 
 ## GitHub Pages
 
-The site is built from the root `index.html`:
+The site is built from the root `index.html` and is deployed from `main` /
+`/ (root)`:
 
-1. Push the repository to GitHub.
-2. **Settings → Pages → Build and deployment → Deploy from a branch**.
-3. Branch: `main`; folder: `/ (root)`; Save.
-4. Wait 2–3 minutes and open
-   <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>.
+- **Live site:** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
+- **Repository:** <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>
+
+Every push to `main` republishes the site automatically.
 
 ## Screenshots
 

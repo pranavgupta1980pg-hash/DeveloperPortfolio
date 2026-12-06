@@ -1,10 +1,11 @@
 # Publishing DeveloperPortfolio
 
-The repository is complete locally. Follow these steps once to publish it as a
-public GitHub repository and enable GitHub Pages.
+The repository and GitHub Pages site are already published. This file keeps the
+original one-time setup procedure for reference and for rebuilding on a new
+machine.
 
-**Repository target:** <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>  
-**Site URL after publishing:** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
+**Repository:** <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>  
+**Live site:** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
 
 ## 1. Sign in to GitHub CLI
 

@@ -77,20 +77,23 @@ development as my next track.
 3. Tick **DeveloperPortfolio** (and `swiftcart-delivery-analytics` if desired).
 4. Save, then refresh the profile and re-capture `Screenshots/github_profile.png`.
 
-## Why the screenshot is currently sparse
+## Current profile status
 
-The profile page is public, but the display name, bio, profile README and pins
-are account settings that require a signed-in session. GitHub CLI was not
-authenticated in the build environment, so those settings could not be changed
-from this repository. Follow the table above once, then replace the screenshot —
-the repository itself is already complete.
+The live profile now shows the display name **Pranav Gupta**, the bio with the
+university and three skills, Gurugram as the location, the live portfolio URL,
+the profile README, and **DeveloperPortfolio** in the pinned section. The
+screenshot was re-captured on 6 December 2026 after these changes.
+
+The only optional item still open is a personal profile photo; the account
+currently uses GitHub's generated identicon. Upload a real photo in
+**Settings → Public profile** if the assessment requires one.
 
 ## Verification checklist
 
 - [x] Public profile URL works without login.
 - [x] `DeveloperPortfolio` repository is public.
 - [ ] Professional photo / avatar set.
-- [ ] Display name `Pranav Gupta` and bio with university + 2 skills.
-- [ ] `pranavgupta1980pg-hash/pranavgupta1980pg-hash` profile README published.
-- [ ] `DeveloperPortfolio` pinned.
-- [ ] `Screenshots/github_profile.png` re-captured after the update.
+- [x] Display name `Pranav Gupta` and bio with university + 2 skills.
+- [x] `pranavgupta1980pg-hash/pranavgupta1980pg-hash` profile README published.
+- [x] `DeveloperPortfolio` pinned.
+- [x] `Screenshots/github_profile.png` re-captured after the update.

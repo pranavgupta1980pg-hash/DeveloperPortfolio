@@ -13,10 +13,10 @@ the machine I work on, the scripts I write, the APIs I can consume, and the
 professional profile I am building. Every claim below has a file, a command or
 a screenshot behind it.
 
-> **Publication status:** the repository and its commit history are complete
-> locally, but it has **not been pushed to GitHub yet**. [`PUBLISH.md`](PUBLISH.md)
-> contains the one-time publish and GitHub Pages steps. URLs labelled
-> *(after publishing)* will exist only after those steps run.
+> **Publication status:** the repository is public and the GitHub Pages site is
+> live.
+> **Repository:** <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>  
+> **Website:** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
 >
 > **Grader shortcut:** [`Assessment_Map.md`](Assessment_Map.md) maps every
 > requirement to the file that satisfies it.
@@ -195,8 +195,8 @@ Full behaviour and captured output are documented in
 
 ### Repository quality
 
-- Repository named exactly **DeveloperPortfolio**, ready to publish (see
-  [`PUBLISH.md`](PUBLISH.md)).
+- Repository named exactly **DeveloperPortfolio** and public on GitHub at
+  <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>.
 - `.gitignore` covers `__pycache__/`, `*.pyc`, `.env` and `.DS_Store`.
 - A staged **Conventional Commit** history, with one commit per deliverable
   rather than one giant commit.
@@ -301,7 +301,7 @@ The root [`index.html`](index.html) contains:
 - project cards for **DeveloperPortfolio** and SwiftCart, each with a GitHub link;
 - a contact section with GitHub, LinkedIn and repository links.
 
-**Deployment URL (after publishing):** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
+**Live deployment URL:** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
 
 ![Portfolio website](Screenshots/portfolio_website.png)
 
@@ -327,52 +327,48 @@ python API/api_fetch.py    # Python-only alternative
 python API/github_api.py   # extended client: pagination, retries, summary
 ```
 
-> Before the repository is published, run the same commands from the local
-> folder; `git clone` only works after step 1 of [`PUBLISH.md`](PUBLISH.md).
+> The commands run from a local checkout. `git clone` downloads the same public
+> repository shown below.
 
-## Publishing
+## Live deployment
 
-The repository is prepared locally and the commit history is complete. To make
-it public and turn on GitHub Pages:
+- **Repository** — <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>
+- **Website** — <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
 
-```powershell
-gh auth login
-powershell -ExecutionPolicy Bypass -File scripts/publish.ps1
-```
-
-Manual commands, verification steps and troubleshooting are in
-[`PUBLISH.md`](PUBLISH.md). The target URLs are:
-
-- Repository — <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>
-- Site (after publishing) — <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
+GitHub Pages is enabled from `main` and `/ (root)`. The site builds automatically
+after each push. [`PUBLISH.md`](PUBLISH.md) keeps the original setup and
+troubleshooting steps for reference.
 
 ## Commit history
 
-The work was committed question by question, as required. Full output of
-`git log --oneline`:
+The work was committed question by question, as required. Run
+`git log --oneline` for hashes and dates; the messages are:
 
 ```text
-5632815 docs: correct test counts and refresh resume evidence
-ea73ac5 fix: capture Linux evidence inside Ubuntu WSL 2
-13f9562 docs: clarify the Linux capture environment
-a293e6b docs: add assessment map for graders
-487c3b5 chore: refresh captured Linux command evidence
-0fdd467 fix: remove unverifiable LinkedIn screenshot and correct claims
-a3a0e22 chore: enforce LF line endings for scripts and docs
-a302898 docs: finalise README and publishing guide
-d92d648 feat: add GitHub Pages portfolio website
-09d15c7 docs: add GitHub profile screenshot and profile guides
-c34605a docs: add personalised learning roadmap
-7efed98 docs: add technical resume PDF
-6a4dc51 feat: add paginated GitHub client and offline tests
-d10e677 data: add GitHub and JSONPlaceholder API responses and summary
-3cadd15 test: capture sysinfo and backup script output
-8e7d374 feat: add extended shell automation toolkit
-1d91cbe feat: add backup.sh folder backup utility
-cccd15c feat: add sysinfo.sh system report
-3c4ba05 feat: add portable Linux system evidence collector
-3ac4f97 docs: add system profile and Linux command outputs
-d09be01 chore: initialise DeveloperPortfolio repository
+docs: record live repository and Pages URLs
+docs: refresh API and profile evidence after publishing
+chore: switch portfolio links to pranavgupta1980pg-hash
+docs: correct test counts and refresh resume evidence
+fix: capture Linux evidence inside Ubuntu WSL 2
+docs: clarify the Linux capture environment
+docs: add assessment map for graders
+chore: refresh captured Linux command evidence
+fix: remove unverifiable LinkedIn screenshot and correct claims
+chore: enforce LF line endings for scripts and docs
+docs: finalise README and publishing guide
+feat: add GitHub Pages portfolio website
+docs: add GitHub profile screenshot and profile guides
+docs: add personalised learning roadmap
+docs: add technical resume PDF
+feat: add paginated GitHub client and offline tests
+data: add GitHub and JSONPlaceholder API responses and summary
+test: capture sysinfo and backup script output
+feat: add extended shell automation toolkit
+feat: add backup.sh folder backup utility
+feat: add sysinfo.sh system report
+feat: add portable Linux system evidence collector
+docs: add system profile and Linux command outputs
+chore: initialise DeveloperPortfolio repository
 ```
 
 ## Profiles
@@ -381,8 +377,8 @@ d09be01 chore: initialise DeveloperPortfolio repository
 |---|---|
 | GitHub | <https://github.com/pranavgupta1980pg-hash> |
 | LinkedIn | <https://www.linkedin.com/in/pranav-gupta-1a8356254> |
-| Portfolio site (after publishing) | <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio> |
-| Repository (after publishing) | <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio> |
+| Portfolio site | <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio> |
+| Repository | <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio> |
 
 ## Academic integrity
 

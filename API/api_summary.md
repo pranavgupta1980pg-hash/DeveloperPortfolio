@@ -64,8 +64,8 @@ $ jq length API/sample_posts.json
 
 The profile now exposes the display name **Pranav Gupta** and the repository
 count, so the extraction returns useful values for every selected field. The
-repository count increases automatically when `DeveloperPortfolio` is published;
-re-running `API/api_commands.sh` refreshes this evidence.
+count includes the published `DeveloperPortfolio` repository; re-running
+`API/api_commands.sh` refreshes this evidence.
 
 ## 5. Files in this folder
 

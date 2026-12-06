@@ -27,9 +27,10 @@ evidence. Capture the real page yourself before the viva:
 5. Add it to the repository, then reference it from the root `README.md` and
    `Portfolio/README.md` (or leave those references as the pending note).
 
-Similarly, update `github_profile.png` after adding the display name, bio,
-profile README and pinned repository described in
-[`../Portfolio/github_profile.md`](../Portfolio/github_profile.md).
+`github_profile.png` was recaptured on 6 December 2026 after setting the display
+name, bio, profile README and pinned repository described in
+[`../Portfolio/github_profile.md`](../Portfolio/github_profile.md). Only the
+LinkedIn capture remains outstanding.
 
 ## Capture tips
 
