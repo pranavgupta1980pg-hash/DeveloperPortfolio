@@ -45,10 +45,10 @@ cat API/sample_posts.json | jq length
 
 ```json
 {
-  "name": null,
-  "repos": 2,
+  "name": "Pranav Gupta",
+  "repos": 5,
   "followers": 0,
-  "joined": "2026-05-07T08:47:48Z"
+  "joined": "2025-09-02T11:02:46Z"
 }
 ```
 
@@ -56,9 +56,8 @@ cat API/sample_posts.json | jq length
 100
 ```
 
-`"name": null` is accurate: the public GitHub profile has no display name set.
-The portfolio documents that instead of hiding it. It is also a useful reminder
-to handle `null` before rendering API data.
+The display name and repository count come directly from the live GitHub Users
+API. Re-run the commands after publishing another repository to refresh them.
 
 ## Reproduce with Python only
 

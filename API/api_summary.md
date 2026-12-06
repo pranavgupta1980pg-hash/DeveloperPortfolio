@@ -52,20 +52,20 @@ elements.
 ```text
 $ jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}' API/github_profile.json
 {
-  "name": null,
-  "repos": 2,
+  "name": "Pranav Gupta",
+  "repos": 5,
   "followers": 0,
-  "joined": "2026-05-07T08:47:48Z"
+  "joined": "2025-09-02T11:02:46Z"
 }
 
 $ jq length API/sample_posts.json
 100
 ```
 
-`"name": null` is not an error: the GitHub profile currently has no public
-display name set. The value is `null` because the JSON key exists but its value
-is empty. This is a useful reminder to check for `null` before displaying API
-data in a user interface.
+The profile now exposes the display name **Pranav Gupta** and the repository
+count, so the extraction returns useful values for every selected field. The
+repository count increases automatically when `DeveloperPortfolio` is published;
+re-running `API/api_commands.sh` refreshes this evidence.
 
 ## 5. Files in this folder
 

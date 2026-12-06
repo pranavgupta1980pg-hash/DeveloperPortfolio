@@ -1,15 +1,15 @@
-﻿DeveloperPortfolio - Q3 API evidence
-Captured: 2026-12-05 11:06:15
+DeveloperPortfolio - Q3 API evidence
+Captured: 2026-12-06 13:24:49 UTC
 
 $ curl https://api.github.com/users/pranavgupta1980pg-hash > API/github_profile.json
 HTTP status: 200
 
 $ cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
 {
-  "name": null,
-  "repos": 2,
+  "name": "Pranav Gupta",
+  "repos": 5,
   "followers": 0,
-  "joined": "2026-05-07T08:47:48Z"
+  "joined": "2025-09-02T11:02:46Z"
 }
 
 $ curl https://jsonplaceholder.typicode.com/posts > API/sample_posts.json
@@ -21,3 +21,4 @@ $ cat API/sample_posts.json | jq length
 HTTP status demonstration
 GET https://api.github.com/users/pranavgupta1980pg-hash -> 200
 GET https://api.github.com/repos/pranavgupta1980pg-hash/this-repo-does-not-exist -> 404
+

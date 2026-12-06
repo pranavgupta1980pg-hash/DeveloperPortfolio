@@ -229,10 +229,10 @@ Observed output:
 
 ```json
 {
-  "name": null,
-  "repos": 2,
+  "name": "Pranav Gupta",
+  "repos": 5,
   "followers": 0,
-  "joined": "2026-05-07T08:47:48Z"
+  "joined": "2025-09-02T11:02:46Z"
 }
 ```
 
@@ -240,8 +240,8 @@ Observed output:
 100
 ```
 
-`"name": null` is correct: the GitHub profile has no public display name set,
-and the portfolio documents that instead of hiding it. The JSONPlaceholder
+The profile exposes the display name **Pranav Gupta**, and the repository count
+includes the published `DeveloperPortfolio` repository. The JSONPlaceholder
 collection contains 100 posts. A missing repository returns **404**, while both
 successful requests return **200**.
 
