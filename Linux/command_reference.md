@@ -2,7 +2,7 @@
 
 A working reference for the commands used in this portfolio. Each entry states **what it does**, **a real example**, and **where it was used**. Commands are grouped by the job they do, not alphabetically, because that is how they are reached for in practice.
 
-> All examples were run in the captured environment (Git Bash on Windows 11). On Ubuntu, replace `ipconfig` with `ip`, and `free`/`uptime` become available.
+> The examples were verified inside Ubuntu 26.04.1 LTS on WSL 2, with the values in the right-hand column. On a native Ubuntu installation the same commands apply; `ipconfig` is the Windows equivalent of `ip`.
 
 ---
 

@@ -1,8 +1,12 @@
-# Capturing the Linux profile on a native Ubuntu host
+# Reproducing the Linux profile on Ubuntu
 
-This guide replaces the three Windows limitations in `system_profile.md` with a true Linux capture. It is written so it can be followed in about 15 minutes on a college lab machine, a virtual machine, or WSL2.
+This is the procedure that produced the committed Linux evidence on 5 December
+2026. It can be repeated in about 15 minutes on a college lab machine, a virtual
+machine, or Ubuntu on WSL 2.
 
-The commands are identical to the ones already committed; only the environment changes.
+The committed capture was made inside **Ubuntu 26.04.1 LTS on WSL 2**, so
+`uname` reports `Linux`, and `free`, `lsblk`, `ip` and `/etc/os-release` all
+work natively.
 
 ---
 
@@ -60,15 +64,19 @@ getent hosts github.com
 curl -sS -o /dev/null -w 'HTTP %{http_code} in %{time_total}s\n' https://api.github.com
 ```
 
-`ls -l` now shows the real `rw-`/`rwx` difference that Git Bash cannot enforce.
+`ls -l` now shows the real `rw-`/`rwx` difference enforced by the Linux
+permission model.
 
-### 5. Replace the committed report
+### 5. Refresh the committed report
+
+When running inside the repository's WSL checkout, the collector writes
+directly into `Linux/outputs/`:
 
 ```bash
-cp Linux/outputs/system_profile_generated.md /path/to/DeveloperPortfolio/Linux/outputs/
 cd /path/to/DeveloperPortfolio
-git add Linux/outputs/system_profile_generated.md Screenshots/
-git commit -m "docs(linux): add native Ubuntu system profile and screenshots"
+./Linux/collect_system_info.sh
+git add Linux/ Linux/outputs/ Screenshots/
+git commit -m "docs(linux): refresh native Ubuntu system evidence"
 git push
 ```
 
@@ -80,9 +88,12 @@ Any Ubuntu 22.04/24.04 machine works. Steps 2-5 are the same. If you cannot inst
 
 ---
 
-## Option C - Keep the Windows capture
+## Option C - Historical Windows capture (superseded)
 
-The committed capture is valid evidence of POSIX command fluency, but it cannot demonstrate Linux kernel behaviour or UNIX permission isolation. If a native capture is impossible, state that clearly in the viva and show this guide as the reproduction plan.
+The repository previously contained a Git Bash capture. It demonstrated POSIX
+command fluency but could not show Linux kernel behaviour or UNIX permissions,
+so it was replaced by the Ubuntu capture described above. The old transcript is
+not referenced by the current documentation.
 
 ---
 
@@ -100,13 +111,13 @@ Do not crop out the command line - the grader must see the command and its outpu
 
 ## Verification checklist
 
-- [ ] `uname -s` prints `Linux`
-- [ ] `/etc/os-release` shows the Ubuntu version
-- [ ] `free -h` prints a memory table
-- [ ] `ip -brief address` prints at least `lo` and one network interface
-- [ ] `ls -l` shows three different permission strings after the three `chmod` commands
-- [ ] `outputs/system_profile_generated.md` was regenerated on the Linux host
-- [ ] Screenshots saved with the exact names above and committed
+- [x] `uname -s` prints `Linux`
+- [x] `/etc/os-release` shows the Ubuntu version
+- [x] `free -h` prints a memory table
+- [x] `df -h` and `lsblk` show the WSL virtual disk
+- [x] `outputs/system_profile_generated.md` was regenerated on the Linux host
+- [x] `commands_output.txt` and its screenshot were captured on Ubuntu
+- [ ] Optional: capture the additional permissions and network screenshots above
 
 ---
 
