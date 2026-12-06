@@ -283,13 +283,17 @@ certification. The editable source is [`Portfolio/resume.html`](Portfolio/resume
 ### LinkedIn profile
 
 **Profile:** <https://www.linkedin.com/in/pranav-gupta-1a8356254>  
+**Screenshot:** [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png)  
 **Headline, About and project entry:** [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md)
 
-A signed-in LinkedIn screenshot is **not committed**. LinkedIn serves an
-authentication wall to automated browsers, and inventing a profile image would
-be misleading evidence. Apply the text in the guide, capture your own profile,
-and add it as `Screenshots/linkedin_profile.png`; the exact steps are in
-[`Screenshots/README.md`](Screenshots/README.md).
+![LinkedIn profile](Screenshots/linkedin_profile.png)
+
+The screenshot is a real capture of the signed-in profile on 6 December 2026 and
+shows the name, degree, university, location and connection count. The
+recommended headline, About section and DeveloperPortfolio project entry in
+[`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md) are still worth
+adding; the degree line also needs the **"Bechlors" → "Bachelors"** spelling fix
+before the viva.
 
 ### Portfolio website (GitHub Pages-ready)
 
@@ -345,6 +349,7 @@ The work was committed question by question, as required. Run
 `git log --oneline` for hashes and dates; the messages are:
 
 ```text
+docs: add LinkedIn profile screenshot
 docs: record live repository and Pages URLs
 docs: refresh API and profile evidence after publishing
 chore: switch portfolio links to pranavgupta1980pg-hash

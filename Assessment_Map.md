@@ -1,8 +1,7 @@
 # Assessment Map
 
 A quick index from each capstone requirement to the evidence that satisfies it.
-Everything listed is in this repository; the one item that still needs the
-student's signed-in browser is marked **Action required**.
+Every screenshot listed is committed in this repository.
 
 | Requirement | Where the evidence lives | Status |
 |---|---|---|
@@ -16,12 +15,12 @@ student's signed-in browser is marked **Action required**.
 | Q3 / CO3 — API interaction and JSON | [`API/github_profile.json`](API/github_profile.json), [`API/sample_posts.json`](API/sample_posts.json), [`API/jq_output.txt`](API/jq_output.txt), [`API/api_summary.md`](API/api_summary.md) | Complete |
 | Q3 — Python API client | [`API/github_api.py`](API/github_api.py), 13 offline tests in [`API/tests/test_github_api.py`](API/tests/test_github_api.py) | Complete |
 | Q4 / CO4 — professional resume PDF | [`Portfolio/resume.pdf`](Portfolio/resume.pdf), source [`Portfolio/resume.html`](Portfolio/resume.html) | Complete |
-| Q4 / CO4 — LinkedIn profile | [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md) | **Action required:** apply the text and capture a signed-in screenshot |
+| Q4 / CO4 — LinkedIn profile | [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md), screenshot [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png) | Complete — real signed-in capture |
 | Q4 / CO4 — GitHub profile | [`Portfolio/github_profile.md`](Portfolio/github_profile.md), screenshot [`Screenshots/github_profile.png`](Screenshots/github_profile.png) | Complete — bio, profile README and pinned repository set |
 | Q4 / CO4 — structured learning roadmap | [`Portfolio/learning_roadmap.md`](Portfolio/learning_roadmap.md) | Complete |
 | Q4 / CO4 — portfolio website | [`index.html`](index.html), screenshot [`Screenshots/portfolio_website.png`](Screenshots/portfolio_website.png) | Complete — live on GitHub Pages |
 | Root README for full marks | [`README.md`](README.md) | Complete |
-| Screenshot evidence index | [`Screenshots/README.md`](Screenshots/README.md) | Complete, with the LinkedIn gap documented |
+| Screenshot evidence index | [`Screenshots/README.md`](Screenshots/README.md) | Complete — every required screenshot present |
 
 ## Honest limitations
 
@@ -33,5 +32,6 @@ student's signed-in browser is marked **Action required**.
 - The repository is public at
   <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio> and GitHub Pages
   is live at <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>.
-- The LinkedIn screenshot is **not committed** because LinkedIn blocks automated
-  capture. An invented image was deliberately not used.
+- The LinkedIn screenshot is a real signed-in capture of the public profile; no
+  image was invented. The profile text still needs the headline, About section
+  and project entry described in `Portfolio/linkedin_profile.md`.

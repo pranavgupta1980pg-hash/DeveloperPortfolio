@@ -10,27 +10,22 @@ referenced from the root [`README.md`](../README.md).
 | `backup_demo.png` | Q2: `backup.sh` success message with archive name and size | Rendered from the real `ShellScripts/backup_demo.txt` run against `~/DeveloperPortfolio`. |
 | `api_demo.png` | Q3: `curl` + `jq` field extraction, post count and 200/404 checks | Rendered from the real `API/jq_output.txt` capture. |
 | `github_profile.png` | Q4: public GitHub profile page | Headless Chrome capture of <https://github.com/pranavgupta1980pg-hash>. |
+| `linkedin_profile.png` | Q4: public LinkedIn profile page | Screenshot of the signed-in LinkedIn mobile profile for <https://www.linkedin.com/in/pranav-gupta-1a8356254>. |
 | `portfolio_website.png` | Q4: portfolio website rendering | Headless Chrome capture of the deployed GitHub Pages site. |
 | `resume_preview.png` | Q4: one-page resume layout | Headless Chrome capture of `Portfolio/resume.html` (the PDF is generated from the same file). |
 
-## Missing evidence you must add
-
-`linkedin_profile.png` is **not committed**. LinkedIn serves an authentication
-wall to automated browsers, and an invented profile image would be false
-evidence. Capture the real page yourself before the viva:
-
-1. Sign in to <https://www.linkedin.com/in/pranav-gupta-1a8356254>.
-2. Update the headline, About, Education and DeveloperPortfolio project using
-   [`../Portfolio/linkedin_profile.md`](../Portfolio/linkedin_profile.md).
-3. Take a clean screenshot of the profile header, About and project section.
-4. Save it as `Screenshots/linkedin_profile.png`.
-5. Add it to the repository, then reference it from the root `README.md` and
-   `Portfolio/README.md` (or leave those references as the pending note).
+## Notes on the profile captures
 
 `github_profile.png` was recaptured on 6 December 2026 after setting the display
 name, bio, profile README and pinned repository described in
-[`../Portfolio/github_profile.md`](../Portfolio/github_profile.md). Only the
-LinkedIn capture remains outstanding.
+[`../Portfolio/github_profile.md`](../Portfolio/github_profile.md).
+
+`linkedin_profile.png` is a real screenshot of the signed-in profile, taken on
+6 December 2026. It shows the name, degree, university, location and connection
+count. The recommended headline, About section and project entry are still to be
+applied; the degree line also reads **"Bechlors"** and should be corrected to
+**"Bachelors"**. See
+[`../Portfolio/linkedin_profile.md`](../Portfolio/linkedin_profile.md).
 
 ## Capture tips
 

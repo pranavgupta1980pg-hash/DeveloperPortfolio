@@ -126,4 +126,4 @@ These settings need a signed-in browser and are not part of the repository:
 | `repository not found` on push | The repo was not created, or the account lacks access. Run `gh repo create` again. |
 | Pages shows 404 | Confirm branch `main`, folder `/ (root)`, and that `index.html` is at the repository root. |
 | Pages builds an old version | Push a new commit or re-run the workflow from the **Actions** tab. |
-| LinkedIn screenshot is missing | Expected: LinkedIn blocks automated capture. Sign in, update the profile, capture the page and add `Screenshots/linkedin_profile.png` as described in [`Screenshots/README.md`](Screenshots/README.md). |
+| LinkedIn screenshot needs a refresh | Sign in, update the profile, and replace `Screenshots/linkedin_profile.png` as described in [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md). |

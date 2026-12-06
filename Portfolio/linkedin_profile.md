@@ -1,13 +1,26 @@
 # LinkedIn Profile Evidence — Pranav Gupta
 
 **Profile:** <https://www.linkedin.com/in/pranav-gupta-1a8356254>  
-**Screenshot:** **not committed yet** — capture it from a signed-in browser
-using the steps at the end of this file.
+**Screenshot:** [`../Screenshots/linkedin_profile.png`](../Screenshots/linkedin_profile.png)
 
-> **Important:** LinkedIn shows a sign-in wall to automated browsers, so no
-> automated screenshot is possible. Rather than commit an invented profile
-> image, this repository leaves the screenshot slot empty until it can be
-> captured honestly. Apply the fields below, then follow the capture steps.
+The screenshot is a real capture of the signed-in profile taken on
+6 December 2026. It shows the name, degree, university, location and connection
+count, so it is genuine evidence rather than a mock-up.
+
+## Current profile state (from the screenshot)
+
+| Field | Visible value |
+|---|---|
+| Name | Pranav Gupta (He/Him) |
+| Degree line | Bechlors of Computer Application |
+| Institution | K.R. Mangalam University |
+| Location | Delhi, India |
+| Network | 195 followers · 156 connections |
+| Photo and cover | Both set |
+
+Still to improve, using the text below: the headline (the degree line is
+currently used as the headline and contains the typo **"Bechlors"**), the About
+section, the DeveloperPortfolio project entry and the skills list.
 
 ## Headline
 
@@ -73,27 +86,30 @@ GitHub: https://github.com/pranavgupta1980pg-hash
 - [x] Public profile URL present in the resume and site.
 - [x] University and course present in the public snippet.
 - [x] DeveloperPortfolio project prepared with GitHub link.
-- [ ] Professional photo.
+- [x] Professional photo.
 - [ ] Headline updated with university and at least two skills.
 - [ ] About section pasted and proof-read.
-- [ ] Education section filled with dates and degree.
+- [ ] Education section filled with dates and degree (fix "Bechlors").
 - [ ] DeveloperPortfolio added under **Projects** with the GitHub URL.
 - [ ] Skills added (at least 10).
-- [ ] Custom URL kept as `linkedin.com/in/pranav-gupta-1a8356254`.
-- [ ] `Screenshots/linkedin_profile.png` captured from the signed-in profile and added to the repository.
+- [x] Custom URL kept as `linkedin.com/in/pranav-gupta-1a8356254`.
+- [x] `Screenshots/linkedin_profile.png` captured from the signed-in profile and added to the repository.
 
-## How to capture the live screenshot
+## How to refresh the screenshot
+
+The committed screenshot shows the current profile. After applying the headline,
+About and project text:
 
 1. Sign in at <https://www.linkedin.com/in/pranav-gupta-1a8356254>.
-2. Make the browser window wide enough to show the header, About, Education and
-   the DeveloperPortfolio project card.
+2. Make the window wide enough to show the header, About, Education and the
+   DeveloperPortfolio project card.
 3. Hide any private notifications or messages.
-4. Use `Win + Shift + S` (or the browser's full-page screenshot) and save as
-   `Screenshots/linkedin_profile.png` (PNG, readable text).
+4. Save the new image over `Screenshots/linkedin_profile.png` (PNG, readable
+   text).
 5. Commit:
 
    ```bash
    git add Screenshots/linkedin_profile.png
-   git commit -m "docs: add signed-in LinkedIn profile screenshot"
+   git commit -m "docs: refresh LinkedIn profile screenshot"
    git push
    ```

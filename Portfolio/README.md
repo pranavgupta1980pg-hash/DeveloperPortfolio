@@ -63,9 +63,9 @@ See [`../Screenshots/README.md`](../Screenshots/README.md) for the full evidence
 table. The profile evidence is:
 
 - `Screenshots/github_profile.png` — captured from the public GitHub profile.
-- `Screenshots/linkedin_profile.png` — **not committed**; capture it from a
-  signed-in browser after applying [`linkedin_profile.md`](linkedin_profile.md).
-  No invented profile image is included.
+- `Screenshots/linkedin_profile.png` — real signed-in capture of the LinkedIn
+  profile; the recommended headline and About text in
+  [`linkedin_profile.md`](linkedin_profile.md) can still be added.
 
 ## Commit history
 
