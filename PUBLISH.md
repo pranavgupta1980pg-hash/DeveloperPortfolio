@@ -3,8 +3,8 @@
 The repository is complete locally. Follow these steps once to publish it as a
 public GitHub repository and enable GitHub Pages.
 
-**Repository target:** <https://github.com/Pranavgupta1980/DeveloperPortfolio>  
-**Site URL after publishing:** <https://pranavgupta1980.github.io/DeveloperPortfolio>
+**Repository target:** <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>  
+**Site URL after publishing:** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
 
 ## 1. Sign in to GitHub CLI
 
@@ -13,7 +13,7 @@ gh auth login
 ```
 
 Choose **GitHub.com → HTTPS → Login with a web browser**, then paste the
-one-time code. Confirm the account is `Pranavgupta1980`:
+one-time code. Confirm the account is `pranavgupta1980pg-hash`:
 
 ```powershell
 gh auth status
@@ -34,7 +34,7 @@ cd "C:\Users\Subha Gupta\OneDrive\Documents\Default Project\DeveloperPortfolio"
 
 # The local history already exists on the main branch.
 # `gh repo create` adds `origin` and pushes for you.
-gh repo create Pranavgupta1980/DeveloperPortfolio `
+gh repo create pranavgupta1980pg-hash/DeveloperPortfolio `
   --public `
   --source . `
   --remote origin `
@@ -49,7 +49,7 @@ repository already exists, use `git push -u origin main` as well.
 Verify:
 
 ```powershell
-gh repo view Pranavgupta1980/DeveloperPortfolio --web
+gh repo view pranavgupta1980pg-hash/DeveloperPortfolio --web
 git log --oneline
 ```
 
@@ -58,7 +58,7 @@ git log --oneline
 ### Option A — CLI
 
 ```powershell
-gh api -X POST repos/Pranavgupta1980/DeveloperPortfolio/pages `
+gh api -X POST repos/pranavgupta1980pg-hash/DeveloperPortfolio/pages `
   -F "source[branch]=main" `
   -F "source[path]=/"
 ```
@@ -67,7 +67,7 @@ If Pages is already enabled, the API returns `409 Already exists`; that is
 harmless. Check the result:
 
 ```powershell
-gh api repos/Pranavgupta1980/DeveloperPortfolio/pages
+gh api repos/pranavgupta1980pg-hash/DeveloperPortfolio/pages
 ```
 
 ### Option B — Web UI
@@ -81,11 +81,11 @@ gh api repos/Pranavgupta1980/DeveloperPortfolio/pages
 ## 4. Verify the live site
 
 ```powershell
-curl.exe -I https://pranavgupta1980.github.io/DeveloperPortfolio/
+curl.exe -I https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio/
 ```
 
 A `200`/`301` response means the site is live. Open
-<https://pranavgupta1980.github.io/DeveloperPortfolio> and check:
+<https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio> and check:
 
 - the hero shows **Pranav Gupta**, BCA (AI & DS), Batch 2026–2029;
 - the project cards link to both repositories;
@@ -121,7 +121,7 @@ These settings need a signed-in browser and are not part of the repository:
 | Symptom | Fix |
 |---|---|
 | `gh: not logged in` | Run `gh auth login` and retry. |
-| `remote origin already exists` | `git remote set-url origin https://github.com/Pranavgupta1980/DeveloperPortfolio.git` |
+| `remote origin already exists` | `git remote set-url origin https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio.git` |
 | `repository not found` on push | The repo was not created, or the account lacks access. Run `gh repo create` again. |
 | Pages shows 404 | Confirm branch `main`, folder `/ (root)`, and that `index.html` is at the repository root. |
 | Pages builds an old version | Push a new commit or re-run the workflow from the **Actions** tab. |

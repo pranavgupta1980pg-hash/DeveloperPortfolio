@@ -1,7 +1,7 @@
-# GitHub API Report - Pranavgupta1980
+# GitHub API Report - pranavgupta1980pg-hash
 
 Generated: 2026-12-05T05:38:44Z  
-Source: `GET /users/Pranavgupta1980` and `GET /users/Pranavgupta1980/repos`
+Source: `GET /users/pranavgupta1980pg-hash` and `GET /users/pranavgupta1980pg-hash/repos`
 
 ## Profile
 
@@ -15,7 +15,7 @@ Source: `GET /users/Pranavgupta1980` and `GET /users/Pranavgupta1980/repos`
 | Following | 0 |
 | Account created | 2026-05-07T08:47:48Z |
 | Account age (days) | 211 |
-| Profile URL | https://github.com/Pranavgupta1980 |
+| Profile URL | https://github.com/pranavgupta1980pg-hash |
 
 ## Repository summary
 
@@ -35,7 +35,7 @@ Source: `GET /users/Pranavgupta1980` and `GET /users/Pranavgupta1980/repos`
 | Repository | Language | Stars | Forks | Updated | URL |
 |---|---|---:|---:|---|---|
 | swiftcart-delivery-analytics | HTML | 0 | 0 | 2026-11-29T10:15:34Z | https://github.com/Pranavgupta1980/swiftcart-delivery-analytics |
-| pranav- | - | 0 | 0 | 2026-05-07T08:48:32Z | https://github.com/Pranavgupta1980/pranav- |
+| pranav- | - | 0 | 0 | 2026-05-07T08:48:32Z | https://github.com/pranavgupta1980pg-hash/pranav- |
 
 ---
 

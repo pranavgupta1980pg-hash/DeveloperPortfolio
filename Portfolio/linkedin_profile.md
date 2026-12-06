@@ -38,8 +38,8 @@ development (React, Node/Express, PostgreSQL). I am open to internships,
 student collaborations and open-source contributions where I can learn from
 code review and ship useful features.
 
-Portfolio: https://pranavgupta1980.github.io/DeveloperPortfolio
-GitHub: https://github.com/Pranavgupta1980
+Portfolio: https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio
+GitHub: https://github.com/pranavgupta1980pg-hash
 ```
 
 ## Education
@@ -59,7 +59,7 @@ GitHub: https://github.com/Pranavgupta1980
 | Title | DeveloperPortfolio |
 | Dates | August 2026 – December 2026 |
 | Description | Built a complete developer ecosystem portfolio with a Linux system audit, executable Bash automation, real REST API evidence, a one-page resume, a semester-wise learning roadmap and a responsive GitHub Pages site. |
-| Link | <https://github.com/Pranavgupta1980/DeveloperPortfolio> |
+| Link | <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio> |
 | Skills | Linux, Bash, Git, GitHub, REST APIs, JSON, Markdown, HTML/CSS |
 
 ## Skills to add

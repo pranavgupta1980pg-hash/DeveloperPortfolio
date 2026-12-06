@@ -33,7 +33,7 @@ sudo apt install -y git curl jq tree shellcheck python3 python3-pip
 
 ```bash
 cd ~
-git clone https://github.com/Pranavgupta1980/DeveloperPortfolio.git
+git clone https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio.git
 cd DeveloperPortfolio/Linux
 chmod +x collect_system_info.sh
 ./collect_system_info.sh

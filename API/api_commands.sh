@@ -13,7 +13,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
-USERNAME="${GITHUB_USERNAME:-Pranavgupta1980}"
+USERNAME="${GITHUB_USERNAME:-pranavgupta1980pg-hash}"
 
 echo "==> Fetching GitHub profile: $USERNAME"
 curl -sS -H "User-Agent: DeveloperPortfolio-Capstone" \

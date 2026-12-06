@@ -4,7 +4,7 @@
 # Usage  : powershell -ExecutionPolicy Bypass -File scripts/publish.ps1
 #          powershell -ExecutionPolicy Bypass -File scripts/publish.ps1 -SkipPages
 #
-# Requires: Git, GitHub CLI (gh), and `gh auth login` completed as Pranavgupta1980.
+# Requires: Git, GitHub CLI (gh), and `gh auth login` completed as pranavgupta1980pg-hash.
 # See PUBLISH.md for the manual steps and troubleshooting.
 # -----------------------------------------------------------------------------
 
@@ -14,7 +14,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-$owner = 'Pranavgupta1980'
+$owner = 'pranavgupta1980pg-hash'
 $name  = 'DeveloperPortfolio'
 $full  = "$owner/$name"
 $repoRoot = Split-Path -Parent $PSScriptRoot

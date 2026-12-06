@@ -1,7 +1,7 @@
 # API Interaction Summary — Q3
 
 **Author:** Pranav Gupta · 260160024 · BCA (AI & DS), Section C  
-**Repository:** <https://github.com/Pranavgupta1980/DeveloperPortfolio>  
+**Repository:** <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>  
 **Captured:** 5 December 2026
 
 ## 1. What is a REST API?
@@ -17,8 +17,8 @@ JSON, which both humans and programs can read easily.
 
 | Code | Meaning | What we observed |
 |---:|---|---|
-| **200 OK** | The request succeeded and the response body contains the requested representation. | Both `GET https://api.github.com/users/Pranavgupta1980` and `GET https://jsonplaceholder.typicode.com/posts` returned **200**, and the JSON bodies were saved locally. |
-| **404 Not Found** | The server understood the request but no resource exists at that URL. | `GET https://api.github.com/repos/Pranavgupta1980/this-repo-does-not-exist` returned **404**, which is expected for a repository that has not been created. |
+| **200 OK** | The request succeeded and the response body contains the requested representation. | Both `GET https://api.github.com/users/pranavgupta1980pg-hash` and `GET https://jsonplaceholder.typicode.com/posts` returned **200**, and the JSON bodies were saved locally. |
+| **404 Not Found** | The server understood the request but no resource exists at that URL. | `GET https://api.github.com/repos/pranavgupta1980pg-hash/this-repo-does-not-exist` returned **404**, which is expected for a repository that has not been created. |
 
 Other common codes worth knowing are `201 Created` after a successful `POST`,
 `301 Moved Permanently` for redirects, `401 Unauthorized` for missing or bad

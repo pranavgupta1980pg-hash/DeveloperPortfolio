@@ -20,7 +20,7 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-USERNAME = "Pranavgupta1980"
+USERNAME = "pranavgupta1980pg-hash"
 GITHUB_URL = f"https://api.github.com/users/{USERNAME}"
 POSTS_URL = "https://jsonplaceholder.typicode.com/posts"
 BASE_DIR = Path(__file__).resolve().parent

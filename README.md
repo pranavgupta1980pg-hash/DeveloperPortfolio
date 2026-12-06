@@ -4,7 +4,7 @@
 **Roll number:** 260160024 · **Batch:** 2026–2029  
 **University:** K. R. Mangalam University, School of Engineering &amp; Technology (SOET)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Pranavgupta1980-181717?logo=github)](https://github.com/Pranavgupta1980)
+[![GitHub](https://img.shields.io/badge/GitHub-pranavgupta1980pg-hash-181717?logo=github)](https://github.com/pranavgupta1980pg-hash)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pranav--gupta--1a8356254-0A66C2?logo=linkedin)](https://www.linkedin.com/in/pranav-gupta-1a8356254)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -212,13 +212,13 @@ git log --oneline
 
 | File | Source |
 |---|---|
-| [`API/github_profile.json`](API/github_profile.json) | `https://api.github.com/users/Pranavgupta1980` |
+| [`API/github_profile.json`](API/github_profile.json) | `https://api.github.com/users/pranavgupta1980pg-hash` |
 | [`API/sample_posts.json`](API/sample_posts.json) | `https://jsonplaceholder.typicode.com/posts` |
 | [`API/jq_output.txt`](API/jq_output.txt) | Exact commands + 200/404 status codes |
 | [`API/api_summary.md`](API/api_summary.md) | REST explanation, status codes and the jq filter explained |
 
 ```bash
-curl https://api.github.com/users/Pranavgupta1980 > API/github_profile.json
+curl https://api.github.com/users/pranavgupta1980pg-hash > API/github_profile.json
 cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
 
 curl https://jsonplaceholder.typicode.com/posts > API/sample_posts.json
@@ -274,7 +274,7 @@ certification. The editable source is [`Portfolio/resume.html`](Portfolio/resume
 
 ### GitHub profile
 
-**Profile:** <https://github.com/Pranavgupta1980>  
+**Profile:** <https://github.com/pranavgupta1980pg-hash>  
 **Screenshot:** [`Screenshots/github_profile.png`](Screenshots/github_profile.png)  
 **Setup guide + profile README:** [`Portfolio/github_profile.md`](Portfolio/github_profile.md)
 
@@ -301,7 +301,7 @@ The root [`index.html`](index.html) contains:
 - project cards for **DeveloperPortfolio** and SwiftCart, each with a GitHub link;
 - a contact section with GitHub, LinkedIn and repository links.
 
-**Deployment URL (after publishing):** <https://pranavgupta1980.github.io/DeveloperPortfolio>
+**Deployment URL (after publishing):** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
 
 ![Portfolio website](Screenshots/portfolio_website.png)
 
@@ -311,7 +311,7 @@ Wait 2–3 minutes, then open the URL above.
 ## How to run
 
 ```bash
-git clone https://github.com/Pranavgupta1980/DeveloperPortfolio.git
+git clone https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio.git
 cd DeveloperPortfolio
 
 chmod +x Linux/*.sh ShellScripts/*.sh API/*.sh
@@ -343,38 +343,46 @@ powershell -ExecutionPolicy Bypass -File scripts/publish.ps1
 Manual commands, verification steps and troubleshooting are in
 [`PUBLISH.md`](PUBLISH.md). The target URLs are:
 
-- Repository — <https://github.com/Pranavgupta1980/DeveloperPortfolio>
-- Site (after publishing) — <https://pranavgupta1980.github.io/DeveloperPortfolio>
+- Repository — <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio>
+- Site (after publishing) — <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
 
 ## Commit history
 
-The work was committed question by question, as required:
+The work was committed question by question, as required. Full output of
+`git log --oneline`:
 
 ```text
-chore: initialise DeveloperPortfolio repository
-docs: add system profile and Linux command outputs
-feat: add portable Linux system evidence collector
-feat: add sysinfo.sh system report
-feat: add backup.sh folder backup utility
-feat: add extended shell automation toolkit
-test: capture sysinfo and backup script output
-data: add GitHub and JSONPlaceholder API responses and summary
-feat: add paginated GitHub client and offline tests
-docs: add technical resume PDF
-docs: add personalised learning roadmap
-docs: add GitHub and LinkedIn profile screenshots
-feat: add GitHub Pages portfolio website
-docs: finalise README and publishing guide
+5632815 docs: correct test counts and refresh resume evidence
+ea73ac5 fix: capture Linux evidence inside Ubuntu WSL 2
+13f9562 docs: clarify the Linux capture environment
+a293e6b docs: add assessment map for graders
+487c3b5 chore: refresh captured Linux command evidence
+0fdd467 fix: remove unverifiable LinkedIn screenshot and correct claims
+a3a0e22 chore: enforce LF line endings for scripts and docs
+a302898 docs: finalise README and publishing guide
+d92d648 feat: add GitHub Pages portfolio website
+09d15c7 docs: add GitHub profile screenshot and profile guides
+c34605a docs: add personalised learning roadmap
+7efed98 docs: add technical resume PDF
+6a4dc51 feat: add paginated GitHub client and offline tests
+d10e677 data: add GitHub and JSONPlaceholder API responses and summary
+3cadd15 test: capture sysinfo and backup script output
+8e7d374 feat: add extended shell automation toolkit
+1d91cbe feat: add backup.sh folder backup utility
+cccd15c feat: add sysinfo.sh system report
+3c4ba05 feat: add portable Linux system evidence collector
+3ac4f97 docs: add system profile and Linux command outputs
+d09be01 chore: initialise DeveloperPortfolio repository
 ```
 
 ## Profiles
 
 | Platform | URL |
 |---|---|
-| GitHub | <https://github.com/Pranavgupta1980> |
+| GitHub | <https://github.com/pranavgupta1980pg-hash> |
 | LinkedIn | <https://www.linkedin.com/in/pranav-gupta-1a8356254> |
-| Portfolio site (after publishing) | <https://pranavgupta1980.github.io/DeveloperPortfolio> |
-| Repository (after publishing) | <https://github.com/Pranavgupta1980/DeveloperPortfolio> |
+| Portfolio site (after publishing) | <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio> |
+| Repository (after publishing) | <https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio> |
 
 ## Academic integrity
 

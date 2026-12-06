@@ -15,7 +15,7 @@ Python 3.9+ is installed without a virtual environment.
 
 Usage:
     python github_api.py
-    python github_api.py Pranavgupta1980 --outdir samples
+    python github_api.py pranavgupta1980pg-hash --outdir samples
     GITHUB_TOKEN=ghp_xxx python github_api.py --quiet
 
 Exit codes:
@@ -40,8 +40,8 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 API_ROOT = "https://api.github.com"
-DEFAULT_USERNAME = "Pranavgupta1980"
-USER_AGENT = "DeveloperPortfolio-API-Lab/1.0 (+https://github.com/Pranavgupta1980)"
+DEFAULT_USERNAME = "pranavgupta1980pg-hash"
+USER_AGENT = "DeveloperPortfolio-API-Lab/1.0 (+https://github.com/pranavgupta1980pg-hash)"
 API_VERSION = "2022-11-28"
 
 
@@ -346,7 +346,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         epilog=(
             "Examples:\n"
             "  python github_api.py\n"
-            "  python github_api.py Pranavgupta1980 --outdir samples\n"
+            "  python github_api.py pranavgupta1980pg-hash --outdir samples\n"
             "  GITHUB_TOKEN=ghp_xxx python github_api.py --quiet\n"
         ),
     )

@@ -1,12 +1,12 @@
 # GitHub Profile Evidence — Pranav Gupta
 
-**Profile:** <https://github.com/Pranavgupta1980>  
+**Profile:** <https://github.com/pranavgupta1980pg-hash>  
 **Screenshot:** [`../Screenshots/github_profile.png`](../Screenshots/github_profile.png)  
 **Captured:** 5 December 2026 from the public profile page.
 
 ## Current profile
 
-The public profile currently shows the account name `Pranavgupta1980`, 2 public
+The public profile currently shows the account name `pranavgupta1980pg-hash`, 2 public
 repositories and the profile avatar. The display name, bio and profile README
 should be added in **Settings → Public profile** so recruiters see a complete
 identity rather than only a username.
@@ -19,13 +19,13 @@ identity rather than only a username.
 | Bio | `BCA (AI & DS) @ K. R. Mangalam University · Python · Linux · Git · Building DeveloperPortfolio` |
 | Company / Education | `K. R. Mangalam University` |
 | Location | `Gurugram, Haryana, India` |
-| Website | `https://pranavgupta1980.github.io/DeveloperPortfolio` |
+| Website | `https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio` |
 | Social link | `https://www.linkedin.com/in/pranav-gupta-1a8356254` |
 | Pinned repository | `DeveloperPortfolio` |
 
 ## Profile README repository
 
-Create a **public** repository named exactly `Pranavgupta1980` (same as the
+Create a **public** repository named exactly `pranavgupta1980pg-hash` (same as the
 username). GitHub treats its `README.md` as the profile page. Paste the content
 below into that repository, commit it, and pin `DeveloperPortfolio` on the
 profile page.
@@ -53,7 +53,7 @@ development as my next track.
 
 | Project | Why it matters |
 |---|---|
-| [DeveloperPortfolio](https://github.com/Pranavgupta1980/DeveloperPortfolio) | Complete developer ecosystem: Linux audit, Bash automation, API evidence, resume, roadmap and a GitHub Pages site. |
+| [DeveloperPortfolio](https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio) | Complete developer ecosystem: Linux audit, Bash automation, API evidence, resume, roadmap and a GitHub Pages site. |
 | [SwiftCart Delivery Analytics](https://github.com/Pranavgupta1980/swiftcart-delivery-analytics) | End-to-end Python data/ML case study with reproducible pipeline, dashboard and published report. |
 
 ## Currently learning
@@ -65,14 +65,14 @@ development as my next track.
 
 ## Connect
 
-- Portfolio: https://pranavgupta1980.github.io/DeveloperPortfolio
+- Portfolio: https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio
 - LinkedIn: https://www.linkedin.com/in/pranav-gupta-1a8356254
-- GitHub: https://github.com/Pranavgupta1980
+- GitHub: https://github.com/pranavgupta1980pg-hash
 ```
 
 ## Pinning DeveloperPortfolio
 
-1. Open <https://github.com/Pranavgupta1980>.
+1. Open <https://github.com/pranavgupta1980pg-hash>.
 2. Click **Customize your pins**.
 3. Tick **DeveloperPortfolio** (and `swiftcart-delivery-analytics` if desired).
 4. Save, then refresh the profile and re-capture `Screenshots/github_profile.png`.
@@ -91,6 +91,6 @@ the repository itself is already complete.
 - [x] `DeveloperPortfolio` repository is public.
 - [ ] Professional photo / avatar set.
 - [ ] Display name `Pranav Gupta` and bio with university + 2 skills.
-- [ ] `Pranavgupta1980/Pranavgupta1980` profile README published.
+- [ ] `pranavgupta1980pg-hash/pranavgupta1980pg-hash` profile README published.
 - [ ] `DeveloperPortfolio` pinned.
 - [ ] `Screenshots/github_profile.png` re-captured after the update.

@@ -55,7 +55,7 @@ The site is built from the root `index.html`:
 2. **Settings → Pages → Build and deployment → Deploy from a branch**.
 3. Branch: `main`; folder: `/ (root)`; Save.
 4. Wait 2–3 minutes and open
-   <https://pranavgupta1980.github.io/DeveloperPortfolio>.
+   <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>.
 
 ## Screenshots
 
@@ -69,21 +69,6 @@ table. The profile evidence is:
 
 ## Commit history
 
-The portfolio was committed in logical stages rather than as one batch:
-
-```text
-chore: initialise DeveloperPortfolio repository
-docs: add system profile and Linux command outputs
-feat: add portable Linux system evidence collector
-feat: add sysinfo.sh system report
-feat: add backup.sh folder backup utility
-feat: add extended shell automation toolkit
-test: capture sysinfo and backup script output
-data: add GitHub and JSONPlaceholder API responses and summary
-feat: add paginated GitHub client and offline tests
-docs: add technical resume PDF
-docs: add personalised learning roadmap
-docs: add GitHub and LinkedIn profile screenshots
-feat: add GitHub Pages portfolio website
-docs: finalise README and publishing guide
-```
+The portfolio was committed in logical stages rather than as one batch. Run
+`git log --oneline` for the full Conventional Commit history; the root
+[`README.md`](../README.md#commit-history) shows the same list with context.

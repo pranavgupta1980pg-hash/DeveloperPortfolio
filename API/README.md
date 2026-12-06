@@ -10,7 +10,7 @@ APIs are public and need no key, so every command below can be re-run.
 
 | File | Contents |
 |---|---|
-| [`github_profile.json`](github_profile.json) | Raw `GET https://api.github.com/users/Pranavgupta1980` response. |
+| [`github_profile.json`](github_profile.json) | Raw `GET https://api.github.com/users/pranavgupta1980pg-hash` response. |
 | [`sample_posts.json`](sample_posts.json) | 100 posts from `https://jsonplaceholder.typicode.com/posts`. |
 | [`jq_output.txt`](jq_output.txt) | Exact commands, extracted output and the observed `200` / `404` status codes. |
 | [`api_summary.md`](api_summary.md) | Written answers: what REST is, status codes, and a line-by-line explanation of the `jq` filter. |
@@ -32,7 +32,7 @@ Or run the two required commands manually:
 
 ```bash
 curl -sS -H "User-Agent: DeveloperPortfolio-Capstone" \
-  https://api.github.com/users/Pranavgupta1980 > API/github_profile.json
+  https://api.github.com/users/pranavgupta1980pg-hash > API/github_profile.json
 
 cat API/github_profile.json \
   | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
@@ -73,8 +73,8 @@ This uses only `urllib` and `json`, so it works on Windows without `curl` or
 
 | Code | Meaning | Evidence |
 |---:|---|---|
-| **200 OK** | Request succeeded; the body contains the resource. | Both `GET /users/Pranavgupta1980` and `GET /posts` returned 200. |
-| **404 Not Found** | No resource exists at that URL. | `GET /repos/Pranavgupta1980/this-repo-does-not-exist` returned 404. |
+| **200 OK** | Request succeeded; the body contains the resource. | Both `GET /users/pranavgupta1980pg-hash` and `GET /posts` returned 200. |
+| **404 Not Found** | No resource exists at that URL. | `GET /repos/pranavgupta1980pg-hash/this-repo-does-not-exist` returned 404. |
 
 `api_commands.sh` also prints the status codes with `curl -w`, so the check is
 reproducible rather than copied from a browser.

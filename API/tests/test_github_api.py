@@ -143,7 +143,7 @@ class RenderReportTests(unittest.TestCase):
 class ParseArgsTests(unittest.TestCase):
     def test_default_username(self):
         args = github_api.parse_args([])
-        self.assertEqual(args.username, "Pranavgupta1980")
+        self.assertEqual(args.username, "pranavgupta1980pg-hash")
         self.assertEqual(args.outdir, "samples")
 
     def test_custom_username_and_outdir(self):
