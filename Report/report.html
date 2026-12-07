@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DeveloperPortfolio — Capstone Project Report</title>
+<style>
+  @page { size: A4; margin: 17mm 15mm 17mm; }
+  :root {
+    --ink: #101012;
+    --muted: #55555e;
+    --line: #d8d8dd;
+    --soft: #f4f4f6;
+    --accent: #1d4ed8;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: var(--ink);
+    font-size: 10pt;
+    line-height: 1.55;
+  }
+  h1, h2, h3, h4 { margin: 0; line-height: 1.2; }
+  h2, h3, h4 { break-after: avoid; }
+  h1 { font-size: 30pt; letter-spacing: -0.8pt; }
+  h2 {
+    font-size: 16pt; letter-spacing: -0.3pt;
+    padding-bottom: 5pt; margin-bottom: 10pt;
+    border-bottom: 1.2pt solid var(--ink);
+  }
+  h3 { font-size: 11.5pt; margin: 14pt 0 5pt; }
+  h4 { font-size: 10pt; margin: 10pt 0 3pt; }
+  p { margin: 0 0 7pt; }
+  a { color: var(--accent); text-decoration: none; }
+  code, pre, .mono { font-family: Consolas, "Cascadia Mono", monospace; }
+  code { font-size: 9pt; background: var(--soft); padding: 0 2pt; border-radius: 2pt; }
+  pre {
+    margin: 0 0 9pt; padding: 8pt 10pt;
+    background: var(--soft); border: 0.6pt solid var(--line);
+    border-radius: 3pt; font-size: 8.2pt; line-height: 1.45;
+    white-space: pre-wrap; word-break: break-word;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 10pt; font-size: 9pt; break-inside: avoid; }
+  th, td { border: 0.6pt solid var(--line); padding: 4pt 6pt; text-align: left; vertical-align: top; word-wrap: break-word; }
+  th { background: var(--soft); font-weight: 700; }
+  ul, ol { margin: 0 0 8pt 15pt; padding: 0; }
+  li { margin-bottom: 3pt; }
+  img { max-width: 100%; display: block; }
+  figure { margin: 8pt 0 12pt; break-inside: avoid; }
+  figure img { max-height: 200mm; width: auto; margin-left: auto; margin-right: auto; }
+  figure.resume img { max-height: 150mm; }
+  figure.api img { max-height: 85mm; }
+  figure.term img { max-height: 135mm; }
+  .cols figure img { max-height: 105mm; }
+  figcaption { font-size: 8pt; color: var(--muted); margin-top: 4pt; }
+  .page { break-before: page; }
+  .no-break { break-inside: avoid; }
+  pre.nobreak { break-inside: avoid; }
+
+  /* Cover */
+  .cover { min-height: 250mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover .rule { height: 3pt; background: var(--ink); width: 42mm; margin-bottom: 14pt; }
+  .cover .eyebrow { font-size: 8.5pt; letter-spacing: 1.6pt; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .cover h1 { margin: 8pt 0 4pt; }
+  .cover .subtitle { font-size: 13pt; color: var(--muted); margin-bottom: 24pt; }
+  .meta-table { width: 100%; font-size: 9.5pt; margin-top: 12pt; }
+  .meta-table td { border: 0; border-bottom: 0.6pt solid var(--line); padding: 6pt 0; }
+  .meta-table td:first-child { width: 34mm; color: var(--muted); }
+  .cover-foot { font-size: 8.5pt; color: var(--muted); border-top: 0.6pt solid var(--line); padding-top: 8pt; }
+
+  .toc { columns: 2; column-gap: 14mm; font-size: 10pt; }
+  .toc div { margin-bottom: 5pt; break-inside: avoid; }
+  .toc b { display: inline-block; width: 8mm; color: var(--muted); }
+
+  .lede { font-size: 11pt; color: var(--muted); margin-bottom: 12pt; break-after: avoid; }
+  .callout { background: var(--soft); border-left: 2.5pt solid var(--ink); padding: 8pt 10pt; margin: 8pt 0 12pt; font-size: 9pt; }
+  .kv td:first-child { width: 32%; font-weight: 600; }
+  .small { font-size: 8.5pt; color: var(--muted); }
+  .status { font-weight: 700; }
+  .cols { display: flex; gap: 10pt; }
+  .cols > figure { flex: 1; margin: 0; }
+  .tag {
+    display: inline-block; font-size: 7.5pt; letter-spacing: 0.6pt; text-transform: uppercase;
+    border: 0.6pt solid var(--line); border-radius: 999px; padding: 1.5pt 6pt; color: var(--muted);
+  }
+  .commits { columns: 2; column-gap: 10mm; font-size: 8.2pt; }
+  .commits div { break-inside: avoid; margin-bottom: 3.5pt; }
+  .commits span { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<div class="cover">
+  <div>
+    <div class="rule"></div>
+    <div class="eyebrow">Capstone Project Report</div>
+    <h1>DeveloperPortfolio</h1>
+    <div class="subtitle">A developer ecosystem portfolio: Linux, Bash automation, REST APIs, resume and a deployed website</div>
+
+    <table class="meta-table">
+      <tr><td>Student</td><td><strong>Pranav Gupta</strong></td></tr>
+      <tr><td>Roll number</td><td>260160024 · Section C</td></tr>
+      <tr><td>Course</td><td>Bachelor of Computer Applications (AI &amp; Data Science)</td></tr>
+      <tr><td>Batch</td><td>2026 – 2029</td></tr>
+      <tr><td>University</td><td>K. R. Mangalam University, Gurugram, Haryana</td></tr>
+      <tr><td>Report date</td><td>7 December 2026</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <table class="meta-table" style="margin-top:0">
+      <tr><td>Repository</td><td>github.com/pranavgupta1980pg-hash/DeveloperPortfolio</td></tr>
+      <tr><td>Live website</td><td>pranavgupta1980pg-hash.github.io/DeveloperPortfolio</td></tr>
+      <tr><td>LinkedIn</td><td>linkedin.com/in/pranav-gupta-1a8356254</td></tr>
+    </table>
+    <div class="cover-foot">
+      Submitted for the DeveloperPortfolio capstone assessment (CO1–CO4).
+      All commands were run on Ubuntu 26.04.1 LTS on WSL 2; all API responses are saved exactly as received.
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENTS ================= -->
+<section class="page">
+  <h2>Contents</h2>
+  <div class="toc">
+    <div><b>1</b> Executive summary</div>
+    <div><b>2</b> Requirement coverage</div>
+    <div><b>3</b> Q1 — Linux &amp; system documentation</div>
+    <div><b>4</b> Q2 — Shell scripting</div>
+    <div><b>5</b> Q3 — Git, GitHub &amp; APIs</div>
+    <div><b>6</b> Q4 — Portfolio &amp; profiles</div>
+    <div><b>7</b> Commit history</div>
+    <div><b>8</b> Verification &amp; limitations</div>
+    <div><b>9</b> Declaration</div>
+  </div>
+
+  <h3>How to read this report</h3>
+  <p>
+    Every claim here maps to a file or a screenshot in the repository. The
+    screenshots are reproduced from the committed evidence images, and the raw
+    command and API output is quoted exactly as captured — nothing is retyped or
+    simulated for this document.
+  </p>
+
+  <div class="callout">
+    <strong>Quick links.</strong>
+    Repository: <a href="https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio">github.com/pranavgupta1980pg-hash/DeveloperPortfolio</a><br>
+    Website: <a href="https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio">pranavgupta1980pg-hash.github.io/DeveloperPortfolio</a>
+  </div>
+</section>
+
+<!-- ================= 1. EXEC SUMMARY ================= -->
+<section>
+  <h2>1. Executive summary</h2>
+  <p class="lede">
+    DeveloperPortfolio is a single public repository that proves four skills
+    areas end to end: Linux fundamentals, Bash automation, REST API integration
+    and professional presentation.
+  </p>
+  <p>
+    The project does not rely on certificates or descriptions. Each component
+    produces runnable artefacts: a system profile collected from a real Ubuntu
+    environment, two required shell scripts plus a tested automation toolkit,
+    saved GitHub and JSONPlaceholder responses with a documented <code>jq</code>
+    workflow, a one-page resume, a learning roadmap, and a responsive website
+    deployed on GitHub Pages.
+  </p>
+  <p>
+    The work was committed in stages so the history reads like a project rather
+    than a single upload. At the time of writing the repository contains
+    <strong>27 Conventional Commits</strong>, <strong>8 evidence screenshots</strong>,
+    <strong>41 passing shell checks</strong> and <strong>13 passing API unit tests</strong>.
+  </p>
+
+  <h3>Deliverables at a glance</h3>
+  <table>
+    <tr><th style="width:22%">Area</th><th>Deliverable</th><th style="width:24%">Evidence</th></tr>
+    <tr><td>Q1 / CO1</td><td>System profile, hardware table, binary conversions and four required command outputs</td><td><code>Linux/</code>, <code>Screenshots/linux_commands.png</code></td></tr>
+    <tr><td>Q2 / CO2</td><td><code>sysinfo.sh</code>, <code>backup.sh</code> and a five-script tested toolkit</td><td><code>ShellScripts/</code>, two screenshots</td></tr>
+    <tr><td>Q3 / CO3</td><td>Public repository, saved JSON, <code>jq</code> extraction and a Python API client</td><td><code>API/</code>, <code>Screenshots/api_demo.png</code></td></tr>
+    <tr><td>Q4 / CO4</td><td>Resume PDF, roadmap, GitHub and LinkedIn profiles, live website</td><td><code>Portfolio/</code>, <code>index.html</code></td></tr>
+  </table>
+</section>
+
+<!-- ================= 2. COVERAGE ================= -->
+<section>
+  <h2>2. Requirement coverage</h2>
+  <p class="lede">Each requirement in the brief, and the file or URL that satisfies it.</p>
+  <table>
+    <tr><th style="width:38%">Requirement</th><th>Where it is satisfied</th><th style="width:16%">Status</th></tr>
+    <tr><td>Q1 — Linux commands and system documentation</td><td><code>Linux/system_profile.md</code>, <code>Linux/commands_output.txt</code>, <code>Linux/command_reference.md</code></td><td class="status">Complete</td></tr>
+    <tr><td>Q1 — required <code>ls</code>, <code>ps</code>, <code>df</code>, <code>free</code> output</td><td><code>Linux/commands_output.txt</code> and <code>Screenshots/linux_commands.png</code></td><td class="status">Complete</td></tr>
+    <tr><td>Q1 — reproducible audit</td><td><code>Linux/collect_system_info.sh</code>, <code>Linux/ubuntu_capture_guide.md</code></td><td class="status">Complete</td></tr>
+    <tr><td>Q2 — required <code>sysinfo.sh</code></td><td><code>ShellScripts/sysinfo.sh</code>, captured output</td><td class="status">Complete</td></tr>
+    <tr><td>Q2 — required <code>backup.sh</code></td><td><code>ShellScripts/backup.sh</code>, captured output</td><td class="status">Complete</td></tr>
+    <tr><td>Q2 — quality and testing</td><td>41 automated checks, five-script toolkit</td><td class="status">Complete</td></tr>
+    <tr><td>Q3 — public repository named <code>DeveloperPortfolio</code></td><td>github.com/pranavgupta1980pg-hash/DeveloperPortfolio</td><td class="status">Complete</td></tr>
+    <tr><td>Q3 — API interaction and JSON</td><td><code>API/github_profile.json</code>, <code>API/sample_posts.json</code>, <code>API/jq_output.txt</code></td><td class="status">Complete</td></tr>
+    <tr><td>Q3 — Python API client</td><td><code>API/github_api.py</code>, 13 offline tests</td><td class="status">Complete</td></tr>
+    <tr><td>Q4 — resume PDF</td><td><code>Portfolio/resume.pdf</code> (source <code>resume.html</code>)</td><td class="status">Complete</td></tr>
+    <tr><td>Q4 — GitHub profile</td><td>Bio, README and pinned repository; screenshot committed</td><td class="status">Complete</td></tr>
+    <tr><td>Q4 — LinkedIn profile</td><td><code>Portfolio/linkedin_profile.md</code>; screenshot committed</td><td class="status">Complete</td></tr>
+    <tr><td>Q4 — learning roadmap</td><td><code>Portfolio/learning_roadmap.md</code></td><td class="status">Complete</td></tr>
+    <tr><td>Q4 — portfolio website</td><td><code>index.html</code>, deployed on GitHub Pages</td><td class="status">Complete</td></tr>
+    <tr><td>Documentation</td><td>Root <code>README.md</code>, <code>Assessment_Map.md</code>, <code>Screenshots/README.md</code></td><td class="status">Complete</td></tr>
+  </table>
+</section>
+
+<!-- ================= 3. Q1 ================= -->
+<section>
+  <h2>3. Q1 — Linux &amp; system documentation</h2>
+  <p class="lede">Four required commands, run inside Ubuntu 26.04.1 LTS on WSL 2, with a documented hardware profile.</p>
+
+  <h3>3.1 Environment</h3>
+  <table class="kv">
+    <tr><td>Workstation</td><td>HP Victus 15 (15-fa1xxx) · hostname <code>LAPTOP-O1C0716G</code></td></tr>
+    <tr><td>Linux environment</td><td>Ubuntu 26.04.1 LTS (Resolute Raccoon) on WSL 2</td></tr>
+    <tr><td>Kernel</td><td>Linux 6.18.58.1-microsoft-standard-WSL2 (x86_64)</td></tr>
+    <tr><td>CPU</td><td>12th Gen Intel Core i5-12450H — 8 physical cores, 12 logical processors on the host</td></tr>
+    <tr><td>Memory</td><td>16 GB physical RAM; 7.6 GiB visible inside WSL 2</td></tr>
+    <tr><td>Storage</td><td>512 GB Samsung NVMe SSD (host); virtual 1 TB disk inside WSL</td></tr>
+    <tr><td>Shell / tools</td><td>GNU Bash 5.3.9, Git, Python 3, curl, jq</td></tr>
+  </table>
+
+  <h3>3.2 Binary conversions</h3>
+  <p><strong>Decimal 75 to binary</strong> by repeated division: 75 → 37 r1 → 18 r1 → 9 r0 → 4 r1 → 2 r0 → 1 r0 → 0 r1. Reading remainders bottom-up gives <strong>75₁₀ = 1001011₂</strong>, verified as 64 + 8 + 2 + 1 = 75.</p>
+  <p><strong>Binary 110101 to decimal</strong> by positional weights: 32 + 16 + 0 + 4 + 0 + 1 = <strong>53₁₀</strong>. Computers use binary because digital circuits have two reliable voltage states, which is simpler and more noise-resistant than distinguishing many levels.</p>
+
+  <h3>3.3 Required command output</h3>
+  <pre>$ ls -la ~
+total 28
+drwxr-x--- 3 pranav pranav 4096 Dec  5 06:55 .
+drwxr-xr-x 3 root   root   4096 Dec  5 06:41 ..
+-rw-r--r-- 1 pranav pranav  220 Feb 13  2026 .bash_logout
+-rw-r--r-- 1 pranav pranav 3771 Feb 13  2026 .bashrc
+-rw-r--r-- 1 pranav pranav  807 Feb 13  2026 .profile
+lrwxrwxrwx 1 pranav pranav   78 Dec  5 06:45 DeveloperPortfolio -> /mnt/c/Users/Subha Gupta/OneDrive/Documents/Default Project/DeveloperPortfolio
+drwxr-xr-x 2 pranav pranav 4096 Dec  5 06:55 DeveloperPortfolio_Backups
+
+$ ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  1.1  0.0   3820  2752 hvc0     Sl+  06:55   0:00 /init
+root           6  0.0  0.0   3820  2292 hvc0     Sl+  06:55   0:00 plan9 --control-socket 6
+root          21  0.0  0.0   3836  1492 ?        Ss   06:55   0:00 /init
+root          22  0.0  0.0   3904  1420 ?        S    06:55   0:00 /init
+pranav        23 10.0  0.0   5080  3760 pts/0    Ss+  06:55   0:00 bash -lc ./Linux/capture_commands.sh
+pranav        31  7.6  0.0   4948  3740 pts/0    S+   06:55   0:00 bash ./Linux/capture_commands.sh
+pranav        41  0.0  0.0   7160  4348 pts/0    R+   06:55   0:00 ps aux
+pranav        42  0.0  0.0  16304  7744 pts/0    S+   06:55   0:00 head -10
+
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+drivers         219G  156G   63G  72% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+C:\             219G  156G   63G  72% /mnt/c
+D:\             257G 1006M  257G   1% /mnt/d
+   … (virtual WSL mounts omitted; full output in Linux/commands_output.txt)
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       454Mi       6.9Gi       3.6Mi       342Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi</pre>
+
+  <figure class="term">
+    <img src="../Screenshots/linux_commands.png" alt="Terminal showing the four required Linux commands">
+    <figcaption>Figure 1 — Required command evidence captured in Ubuntu 26.04.1 LTS on WSL 2 (5 December 2026).</figcaption>
+  </figure>
+</section>
+
+<!-- ================= 4. Q2 ================= -->
+<section>
+  <h2>4. Q2 — Shell scripting</h2>
+  <p class="lede">Two required scripts plus a five-script toolkit, all executable and covered by 41 automated checks.</p>
+
+  <h3>4.1 sysinfo.sh</h3>
+  <p>
+    Prints a formatted system report: identity, CPU model and cores, memory
+    usage and the top processes by CPU. It resolves physical cores from
+    <code>lscpu</code> rather than assuming one thread per core.
+  </p>
+  <pre>======================================================================
+                 DEVELOPER SYSTEM INFORMATION REPORT
+======================================================================
+ Name       : Pranav Gupta
+ Roll No.   : 260160024 (Section C)
+ Course     : BCA (AI & DS)
+ University : K.R. Mangalam University
+ Generated  : Saturday, 05 December 2026, 06:55:36 AM UTC
+======================================================================
+
+CPU
+  Model      : 12th Gen Intel(R) Core(TM) i5-12450H
+  Cores      : 6 physical (2 thread(s) per core)
+  Logical CPUs: 12
+
+MEMORY
+  Total      : 7.6Gi
+  Used       : 456Mi (5.9%)
+  Free       : 6.9Gi
+  Available  : 7.1Gi
+
+======================================================================
+ Report generated successfully.
+======================================================================</pre>
+
+  <h3>4.2 backup.sh</h3>
+  <p>
+    Creates a timestamped <code>.tar.gz</code> archive, verifies the source
+    folder, writes a persistent log and prints a success summary. It exits with
+    a usage message when no folder is supplied.
+  </p>
+  <pre>Backup completed successfully.
+Archive : backup_2026-12-05_06-55-36.tar.gz
+Location: ~/DeveloperPortfolio_Backups
+Size    : 2.4M
+Log     : ~/DeveloperPortfolio_Backups/backup.log</pre>
+
+  <div class="cols">
+    <figure>
+      <img src="../Screenshots/sysinfo_demo.png" alt="sysinfo.sh output">
+      <figcaption>Figure 2 — sysinfo.sh report.</figcaption>
+    </figure>
+    <figure>
+      <img src="../Screenshots/backup_demo.png" alt="backup.sh output">
+      <figcaption>Figure 3 — backup.sh success output.</figcaption>
+    </figure>
+  </div>
+
+  <h3>4.3 Testing</h3>
+  <p>
+    <code>ShellScripts/tests/test_scripts.sh</code> checks exit codes, required
+    output lines, archive creation, permission handling and shellcheck-style
+    hygiene. Latest run:
+  </p>
+  <pre>============================================
+RESULT: 41 passed, 0 failed
+============================================</pre>
+</section>
+
+<!-- ================= 5. Q3 ================= -->
+<section>
+  <h2>5. Q3 — Git, GitHub &amp; APIs</h2>
+  <p class="lede">A public repository with a readable history, real saved JSON and a documented extraction workflow.</p>
+
+  <h3>5.1 Repository and history</h3>
+  <p>
+    The repository is public at
+    <a href="https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio">github.com/pranavgupta1980pg-hash/DeveloperPortfolio</a>.
+    Work was committed stage by stage using Conventional Commit prefixes
+    (<code>feat</code>, <code>fix</code>, <code>docs</code>, <code>chore</code>,
+    <code>test</code>, <code>data</code>, <code>style</code>), with at least one
+    commit per question.
+  </p>
+
+  <h3>5.2 Python client</h3>
+  <p>
+    <code>API/github_api.py</code> extends the basic fetch with pagination,
+    retry with backoff, rate-limit reporting and a summary writer. It is tested
+    offline with fixture JSON, so the suite runs without network access:
+    <strong>13 tests, all passing</strong>.
+  </p>
+
+  <figure class="api">
+    <img src="../Screenshots/api_demo.png" alt="curl and jq evidence">
+    <figcaption>Figure 4 — Q3 curl and jq evidence captured on 6 December 2026.</figcaption>
+  </figure>
+
+  <h3>5.3 Saved JSON and jq extraction</h3>
+  <p>
+    Two public APIs are used: the GitHub Users API for profile data and
+    JSONPlaceholder for a 100-post sample. Both responses are committed exactly
+    as received, so the evidence can be re-checked offline.
+  </p>
+  <pre>$ curl https://api.github.com/users/pranavgupta1980pg-hash > API/github_profile.json
+HTTP status: 200
+
+$ cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
+{
+  "name": "Pranav Gupta",
+  "repos": 5,
+  "followers": 0,
+  "joined": "2025-09-02T11:02:46Z"
+}
+
+$ curl https://jsonplaceholder.typicode.com/posts > API/sample_posts.json
+HTTP status: 200
+
+$ cat API/sample_posts.json | jq length
+100
+
+HTTP status demonstration
+GET https://api.github.com/users/pranavgupta1980pg-hash -> 200
+GET https://api.github.com/repos/pranavgupta1980pg-hash/this-repo-does-not-exist -> 404</pre>
+</section>
+
+<!-- ================= 6. Q4 ================= -->
+<section>
+  <h2>6. Q4 — Portfolio &amp; profiles</h2>
+  <p class="lede">A resume, a roadmap, two live profiles and a website that ties the evidence together.</p>
+
+  <h3>6.1 Resume</h3>
+  <figure class="resume">
+    <img src="../Screenshots/resume_preview.png" alt="One-page resume preview">
+    <figcaption>Figure 5 — One-page resume, generated from <code>Portfolio/resume.html</code> to <code>Portfolio/resume.pdf</code>.</figcaption>
+  </figure>
+
+  <h3>6.2 Learning roadmap</h3>
+  <table>
+    <tr><th style="width:14%">Phase</th><th style="width:26%">Months</th><th>Theme and deliverable</th></tr>
+    <tr><td>1</td><td>Jan – Mar 2027</td><td>Depth in Python, SQL and Linux — SQL + Python CLI project</td></tr>
+    <tr><td>2</td><td>Apr – Jun 2027</td><td>Data analysis and visual storytelling — public-data dashboard + report</td></tr>
+    <tr><td>3</td><td>Jul – Sep 2027</td><td>Machine learning and deployment — deployed ML API with CI</td></tr>
+    <tr><td>4</td><td>Oct – Dec 2027</td><td>Professional presence and job search — portfolio v2 + 100 applications</td></tr>
+  </table>
+  <p class="small">Target: a data analytics or junior Python developer internship by December 2027, with four public projects a reviewer can run unaided.</p>
+
+  <div class="cols">
+    <figure>
+      <img src="../Screenshots/github_profile.png" alt="GitHub profile">
+      <figcaption>Figure 6 — GitHub profile with bio, profile README and pinned DeveloperPortfolio repository.</figcaption>
+    </figure>
+    <figure>
+      <img src="../Screenshots/linkedin_profile.png" alt="LinkedIn profile">
+      <figcaption>Figure 7 — LinkedIn profile (real signed-in capture, 6 December 2026).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h3>6.3 Portfolio website</h3>
+  <p>
+    The site is a single <code>index.html</code> with no build step, deployed
+    from <code>main</code> on GitHub Pages. The design is deliberately minimal:
+    a near-black surface, one soft accent for links, flat borders and no
+    gradients or shadows.
+  </p>
+  <p><strong>Live:</strong> <a href="https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio">pranavgupta1980pg-hash.github.io/DeveloperPortfolio</a></p>
+
+  <table>
+    <tr><th style="width:24%">Profile</th><th>What a reviewer can verify</th></tr>
+    <tr><td>GitHub</td><td>Display name, bio, profile README and <code>DeveloperPortfolio</code> in the pinned repositories</td></tr>
+    <tr><td>LinkedIn</td><td>Photo, degree, university, location and connection count (195 followers · 156 connections)</td></tr>
+  </table>
+  <figure class="site">
+    <img src="../Screenshots/portfolio_website.png" alt="Portfolio website">
+    <figcaption>Figure 8 — Deployed portfolio website, captured 7 December 2026.</figcaption>
+  </figure>
+</section>
+
+<!-- ================= 7. COMMITS ================= -->
+<section>
+  <h2>7. Commit history</h2>
+  <p class="lede">27 Conventional Commits at the time of generation; this report adds one more.</p>
+  <div class="commits">
+    <div>docs: refresh website screenshot for minimal theme</div>
+    <div>style: reduce portfolio palette to a minimal monochrome theme</div>
+    <div>docs: add LinkedIn profile screenshot</div>
+    <div>docs: record live repository and Pages URLs</div>
+    <div>docs: refresh API and profile evidence after publishing</div>
+    <div>chore: switch portfolio links to pranavgupta1980pg-hash</div>
+    <div>docs: correct test counts and refresh resume evidence</div>
+    <div>fix: capture Linux evidence inside Ubuntu WSL 2</div>
+    <div>docs: clarify the Linux capture environment</div>
+    <div>docs: add assessment map for graders</div>
+    <div>chore: refresh captured Linux command evidence</div>
+    <div>fix: remove unverifiable LinkedIn screenshot and correct claims</div>
+    <div>chore: enforce LF line endings for scripts and docs</div>
+    <div>docs: finalise README and publishing guide</div>
+    <div>feat: add GitHub Pages portfolio website</div>
+    <div>docs: add GitHub profile screenshot and profile guides</div>
+    <div>docs: add personalised learning roadmap</div>
+    <div>docs: add technical resume PDF</div>
+    <div>feat: add paginated GitHub client and offline tests</div>
+    <div>data: add GitHub and JSONPlaceholder API responses and summary</div>
+    <div>test: capture sysinfo and backup script output</div>
+    <div>feat: add extended shell automation toolkit</div>
+    <div>feat: add backup.sh folder backup utility</div>
+    <div>feat: add sysinfo.sh system report</div>
+    <div>feat: add portable Linux system evidence collector</div>
+    <div>docs: add system profile and Linux command outputs</div>
+    <div>chore: initialise DeveloperPortfolio repository</div>
+  </div>
+</section>
+
+<!-- ================= 8. VERIFICATION ================= -->
+<section>
+  <h2>8. Verification &amp; limitations</h2>
+
+  <h3>8.1 What was verified</h3>
+  <table>
+    <tr><th style="width:46%">Check</th><th>Result</th></tr>
+    <tr><td>Shell test suite</td><td>41 passed, 0 failed</td></tr>
+    <tr><td>API unit tests (offline)</td><td>13 passed</td></tr>
+    <tr><td>Shell scripts tracked with executable bit</td><td>13 / 13</td></tr>
+    <tr><td>Required files present</td><td>All present</td></tr>
+    <tr><td>README screenshot references</td><td>8 / 8 resolve</td></tr>
+    <tr><td>Repository visibility</td><td>Public</td></tr>
+    <tr><td>GitHub Pages</td><td>Built; HTTP 200</td></tr>
+    <tr><td>Conventional Commit messages</td><td>All commits</td></tr>
+  </table>
+
+  <h3>8.2 Honest limitations</h3>
+  <ul>
+    <li>
+      Linux evidence was collected inside <strong>Ubuntu 26.04.1 LTS on WSL 2</strong>.
+      WSL presents its own memory budget and a virtual block device, so physical
+      RAM and SSD values are cross-checked against the Windows host and labelled
+      separately in <code>Linux/system_profile.md</code>.
+    </li>
+    <li>
+      The LinkedIn screenshot is a real signed-in capture; no image was invented.
+      The recommended headline, About section and project entry can still be
+      added using <code>Portfolio/linkedin_profile.md</code>;
+      the degree line also needs the “Bechlors” → “Bachelors” spelling fix.
+    </li>
+    <li>
+      The <code>repos: 5</code> value in the GitHub API example will increase as
+      more public repositories are published; re-running
+      <code>API/api_commands.sh</code> refreshes it.
+    </li>
+  </ul>
+
+  <h3>8.3 Reproducing the evidence</h3>
+  <pre class="nobreak">git clone https://github.com/pranavgupta1980pg-hash/DeveloperPortfolio.git
+cd DeveloperPortfolio
+
+# Q1 — regenerate the system evidence (Linux)
+./Linux/collect_system_info.sh
+
+# Q2 — scripts and tests
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh ~/DeveloperPortfolio
+./ShellScripts/tests/test_scripts.sh
+
+# Q3 — API evidence and tests
+./API/api_commands.sh
+python3 -m unittest discover -s API/tests</pre>
+</section>
+
+<!-- ================= 9. DECLARATION ================= -->
+<section>
+  <h2>9. Declaration</h2>
+  <p>
+    I declare that the work in this repository and report was produced by me for
+    the DeveloperPortfolio capstone. All commands were run by me on my own
+    machine, and all screenshots are captures of my own environment and
+    profiles. API responses come from the public GitHub and JSONPlaceholder
+    services and are stored exactly as received. The lecture material from
+    K. R. Mangalam University informed the structure of the resume, roadmap and
+    profile guidance; the implementation and wording are my own.
+  </p>
+
+  <table style="margin-top:26pt" class="meta-table">
+    <tr><td style="width:34mm">Name</td><td>Pranav Gupta</td></tr>
+    <tr><td>Roll number</td><td>260160024</td></tr>
+    <tr><td>Course</td><td>BCA (AI &amp; Data Science), Section C</td></tr>
+    <tr><td>Date</td><td>7 December 2026</td></tr>
+    <tr><td>Signature</td><td style="height:18mm"></td></tr>
+  </table>
+
+  <p class="small" style="margin-top:20pt">
+    Repository: github.com/pranavgupta1980pg-hash/DeveloperPortfolio ·
+    Website: pranavgupta1980pg-hash.github.io/DeveloperPortfolio
+  </p>
+</section>
+
+</body>
+</html>

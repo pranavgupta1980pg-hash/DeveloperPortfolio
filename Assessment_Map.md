@@ -21,6 +21,7 @@ Every screenshot listed is committed in this repository.
 | Q4 / CO4 — portfolio website | [`index.html`](index.html), screenshot [`Screenshots/portfolio_website.png`](Screenshots/portfolio_website.png) | Complete — live on GitHub Pages |
 | Root README for full marks | [`README.md`](README.md) | Complete |
 | Screenshot evidence index | [`Screenshots/README.md`](Screenshots/README.md) | Complete — every required screenshot present |
+| Printable submission report | [`Report/DeveloperPortfolio_Report.pdf`](Report/DeveloperPortfolio_Report.pdf) | Complete — 12 pages, generated from `Report/report.html` |
 
 ## Honest limitations
 

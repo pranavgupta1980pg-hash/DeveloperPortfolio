@@ -31,6 +31,12 @@ a screenshot behind it.
 | [`Portfolio/`](Portfolio/) | **Q4 — CO4** | One-page resume PDF, semester-wise roadmap, GitHub profile guide and LinkedIn profile plan. |
 | [`Screenshots/`](Screenshots/) | All sections | Terminal, API, profile, website and resume evidence. |
 | [`index.html`](index.html) | Q4 — CO4 | Responsive GitHub Pages portfolio. |
+| [`Report/`](Report/) | All sections | Printable 12-page capstone report that consolidates the requirement map and Q1–Q4 evidence. |
+
+A print-ready version of this documentation is
+[`Report/DeveloperPortfolio_Report.pdf`](Report/DeveloperPortfolio_Report.pdf);
+its source is `Report/report.html` and it can be regenerated with
+`scripts/build_report.ps1`.
 
 ## Repository structure
 
@@ -83,10 +89,16 @@ DeveloperPortfolio/
 │   ├── backup_demo.png
 │   ├── api_demo.png
 │   ├── github_profile.png
+│   ├── linkedin_profile.png
 │   ├── portfolio_website.png
 │   ├── resume_preview.png
 │   └── README.md
+├── Report/
+│   ├── DeveloperPortfolio_Report.pdf
+│   ├── report.html
+│   └── README.md
 ├── scripts/
+│   ├── build_report.ps1
 │   └── publish.ps1
 ├── .gitignore
 ├── .gitattributes
@@ -352,6 +364,7 @@ The work was committed question by question, as required. Run
 `git log --oneline` for hashes and dates; the messages are:
 
 ```text
+docs: add capstone project report PDF
 docs: refresh website screenshot for minimal theme
 style: reduce portfolio palette to a minimal monochrome theme
 docs: add LinkedIn profile screenshot
