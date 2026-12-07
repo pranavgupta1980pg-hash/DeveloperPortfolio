@@ -11,7 +11,7 @@ referenced from the root [`README.md`](../README.md).
 | `api_demo.png` | Q3: `curl` + `jq` field extraction, post count and 200/404 checks | Rendered from the real `API/jq_output.txt` capture. |
 | `github_profile.png` | Q4: public GitHub profile page | Headless Chrome capture of <https://github.com/pranavgupta1980pg-hash>. |
 | `linkedin_profile.png` | Q4: public LinkedIn profile page | Screenshot of the signed-in LinkedIn mobile profile for <https://www.linkedin.com/in/pranav-gupta-1a8356254>. |
-| `portfolio_website.png` | Q4: portfolio website rendering | Headless Chrome capture of the deployed GitHub Pages site. |
+| `portfolio_website.png` | Q4: portfolio website rendering | Headless Chrome capture of the deployed GitHub Pages site (minimal monochrome theme). |
 | `resume_preview.png` | Q4: one-page resume layout | Headless Chrome capture of `Portfolio/resume.html` (the PDF is generated from the same file). |
 
 ## Notes on the profile captures

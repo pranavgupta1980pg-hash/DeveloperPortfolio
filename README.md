@@ -295,7 +295,7 @@ recommended headline, About section and DeveloperPortfolio project entry in
 adding; the degree line also needs the **"Bechlors" → "Bachelors"** spelling fix
 before the viva.
 
-### Portfolio website (GitHub Pages-ready)
+### Portfolio website (GitHub Pages)
 
 The root [`index.html`](index.html) contains:
 
@@ -305,12 +305,15 @@ The root [`index.html`](index.html) contains:
 - project cards for **DeveloperPortfolio** and SwiftCart, each with a GitHub link;
 - a contact section with GitHub, LinkedIn and repository links.
 
+The design is deliberately minimal: a near-black surface, one soft accent for
+links, flat borders and no gradients or drop shadows.
+
 **Live deployment URL:** <https://pranavgupta1980pg-hash.github.io/DeveloperPortfolio>
 
 ![Portfolio website](Screenshots/portfolio_website.png)
 
-**Deploy:** Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
-Wait 2–3 minutes, then open the URL above.
+**Deploy:** GitHub Pages serves `main` → `/ (root)`; every push republishes the
+site within a minute or two.
 
 ## How to run
 
@@ -349,6 +352,8 @@ The work was committed question by question, as required. Run
 `git log --oneline` for hashes and dates; the messages are:
 
 ```text
+docs: refresh website screenshot for minimal theme
+style: reduce portfolio palette to a minimal monochrome theme
 docs: add LinkedIn profile screenshot
 docs: record live repository and Pages URLs
 docs: refresh API and profile evidence after publishing
